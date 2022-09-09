@@ -30,6 +30,7 @@ I am a chronic overthinker that sparks up during collaboration and idea sharing.
 <img src="https://user-images.githubusercontent.com/102149932/189337407-b38e3a46-d756-4ada-bffc-8ecefae67159.jpg">
 <img src="https://user-images.githubusercontent.com/102149932/189337421-7edb93d3-b0c0-49f2-8370-c1d34f3e28a8.jpg">
 <img src="https://user-images.githubusercontent.com/102149932/189338049-754da9a6-4b8b-4d6f-ab1a-d89bb7a2ab60.gif" width="133" height="100"> 
+<img src="https://user-images.githubusercontent.com/102149932/189339232-8b6c1e1d-61ce-46eb-97ab-6f41b2762e27.jpg">
 
 
 My background is in International Business and Marketing 💼, I have experience working in Management and Logistics, though while living in the Netherlands I decided to change my profile and am now a Junior Developer💻 with a keen eye 👀 for detail and eagerness to learn new tricks. 
