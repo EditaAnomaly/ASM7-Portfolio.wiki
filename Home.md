@@ -24,7 +24,7 @@ The following skills should be developed during the course of this semester.
 I am a chronic overthinker that sparks up during collaboration and idea sharing. I love playing video games 🎮, reading books📚 and spending time with my furry family (Joey 🐈 and Chloe 🐕) be it outside hiking or chilling on the couch with Movies or Series.
  
 <img src="https://user-images.githubusercontent.com/102149932/189333096-412951be-148e-464b-add4-ec13eca82805.jpg" width="75" height="100">
-<img src="https://user-images.githubusercontent.com/102149932/189338775-3645ce49-2ab0-4a49-8e54-3f4a5db93425.gif" width="75" height="100">
+<img src="https://user-images.githubusercontent.com/102149932/189338775-3645ce49-2ab0-4a49-8e54-3f4a5db93425.gif" width="58" height="100">
 <img src="https://user-images.githubusercontent.com/102149932/189336919-a4121a77-f9de-47a0-89b2-849e76e276f6.jpg">
 <img src="https://user-images.githubusercontent.com/102149932/189337416-47c11eae-6ce5-4e70-9e5a-6e9da65a8525.jpg">
 <img src="https://user-images.githubusercontent.com/102149932/189337407-b38e3a46-d756-4ada-bffc-8ecefae67159.jpg">
