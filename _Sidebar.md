@@ -1,2 +1,1 @@
 Group Project
-Individual Project
