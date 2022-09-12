@@ -1,0 +1,1 @@
+Individual project is done alone and there were cases provided that we could choose from.
