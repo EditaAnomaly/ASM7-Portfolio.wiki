@@ -1,4 +1,3 @@
-# Introduction
 This semester is about designing and developing mobile applications. The aim is to offer a high technological readiness level (consider deployment to Appstore, tests, maintenance, scalability and security), specialize in a particular direction, apply distinguishing factors (playfulness, engagement, comprehensiveness, interaction) and broaden the context of mobile development by considering a variety of devices. 
 
 ### Learning Outcomes
