@@ -17,7 +17,7 @@ The following skills should be developed during the course of this semester.
 
 # Contents
 ### [Group Project](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Group-Project)
-### Individual project 
+### [Individual project](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Individual-Project)
 
 # About Me
 I am a chronic overthinker that sparks up during collaboration and idea sharing. I love playing video games 🎮, reading books📚 and spending time with my furry family (Joey 🐈 and Chloe 🐕) be it outside hiking or chilling on the couch with Movies or Series.
