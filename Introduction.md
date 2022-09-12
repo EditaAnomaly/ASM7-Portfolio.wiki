@@ -16,7 +16,7 @@ The following skills should be developed during the course of this semester.
 🧑🏼‍💻 **Professional skills:** Demonstrating a professional attitude by personal Leadership, targeted interaction with stakeholders and ability to process feedback.
 
 # Contents
-### Group Project 
+### [Group Project](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Group-Project)
 ### Individual project 
 
 # About Me
