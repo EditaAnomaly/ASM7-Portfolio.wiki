@@ -1,7 +1,21 @@
-The group consists of 5 students
+# The Supermarket of the Future 🛒
+The group consists of 4 students. The goal is to recognize opportunities in retail and offer a solution that would enhance the grocery shopping experience. The client is a Jumbo supermarket, though students are free to to find solutions beyond one supermarket chain. 
+
+satisfies business goals but also satisfies customer and user experience. Incorporate the companies philosophy.
+
+## The Pressure Cooker
+The project began with the Pressure Cooker where within a week students were to come up and demo the potential ideas (prototypes) to the client and teachers. 
 
 Brainstorming and Ideation
 Venn Diagram: 
-The Dark Side: 
-Draw the Ideas
-Problem Tree : https://toolkits.dss.cloud/design/method-card/problem-tree-2/
+
+## Sprint 1
+The Dark Side: a method that pushes the boundaries and makes people think outside the box. It gave us a lot of interesting ideas, helped to come out of our shells and overall was well received by the team.
+Draw the Ideas: We used this method to sketch and explain how we see the idea. It helped us realized the differences and similarities of the same idea in our heads and thus, improve the concept.
+Problem Tree: https://toolkits.dss.cloud/design/method-card/problem-tree-2/
+Design Thinking Venn Diagram: 
+
+
+### Sprint 1 Peer Review:
+![image](https://user-images.githubusercontent.com/102149932/190589710-5eb0eea6-7c0a-4613-8d05-9bdb6679b999.png)
+
