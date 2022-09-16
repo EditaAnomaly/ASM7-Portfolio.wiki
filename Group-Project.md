@@ -1,9 +1,9 @@
-# The Supermarket of the Future 🛒
+# 🛒 The Supermarket of the Future
 The group consists of 4 students. The goal is to recognize opportunities in retail and offer a solution that would enhance the grocery shopping experience. The client is a Jumbo supermarket, though students are free to to find solutions beyond one supermarket chain. 
 
 satisfies business goals but also satisfies customer and user experience. Incorporate the companies philosophy.
 
-## The Pressure Cooker ♨️
+## ♨️ The Pressure Cooker
 The project began with the Pressure Cooker where within a week students were to come up and demo the potential ideas (prototypes) to the client and teachers. 
 
 ## Sprint 1
