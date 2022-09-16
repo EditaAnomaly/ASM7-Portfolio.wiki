@@ -18,12 +18,14 @@ We have filtered the most promising ones as per teams agreement and used sticky 
 ![image](https://user-images.githubusercontent.com/102149932/190630413-59cf7215-38e0-4a72-83f9-08af0c9daeb9.png)
 Since we still could not decide or see one idea prevailing we also gathered inspiration from Dr Edward de Bono and his Six Thinking Hats of Parallel Thinking ([source](https://www.oventhal.com/blog/2019/5/20/dr-edward-de-bono)) and made a Pros and Cons table of the core ideas and openly discussed how we feel about them, their creative and technical potential etc. The ideation can be found [here](https://miro.com/app/board/uXjVPbushUI=/?share_link_id=477301292053).
 
-Ultimately, we felt stuck with the same ideas and decided that we need to push the boundaries further. I adviced team to use The Dark Side method ([source](https://toolkits.dss.cloud/design/method-card/dark-side/)). It made us think outside the box by inverting our problem, thus instead of thinking of ways to improve the shopping experience we ideated on how to make it worse. 
+Ultimately, we felt stuck with the same ideas and decided that we need to push the boundaries further. I advised team to use The Dark Side method ([source](https://toolkits.dss.cloud/design/method-card/dark-side/)). It made us think outside the box by inverting our problem, thus instead of thinking of ways to improve the shopping experience we ideated on how to make it worse. 
 ![dark_side](https://user-images.githubusercontent.com/102149932/190632178-6e77e2ad-b51b-419b-9002-5e4921f4a289.jpeg)Then, we reviewed the ideas one by one and tried to think of counter-solutions. It gave us a lot of interesting ideas, helped to come out of our shells and overall was well received by the team.
 
-It was becoming clear that our ideas are bundling over similar concepts. ......
-
-We then drew the ideas using.... Draw the Ideas: We used this method to sketch and explain how we see the idea. It helped us realized the differences and similarities of the same idea in our heads and thus, improve the concept.
+It was becoming clear that our ideas are bundling over similar concepts, when we tried bundling them together we saw a pattern. Most of them were revolving around improving or building upon a shopping cart. Thus, we decided to develop it further and see where it gets us, we used Idea Drawing ([source](https://www.designkit.org/methods/get-visual)). Sketching illustrated the idea rapidly and helped in explaining how we see the idea to each other. It made us realized the differences and similarities of the same idea in our heads and thus, was vital in improving the concept.
+Therefore, the Smart Shopping Cart (Karel the Cart) were born.
+![IMG-20220912-WA0004](https://user-images.githubusercontent.com/102149932/190676254-025635e0-fd88-45c0-8b7b-5a9c3931337d.jpg)
+![IMG-20220912-WA0006](https://user-images.githubusercontent.com/102149932/190676260-99c07299-24e1-450b-a3ef-6153096a510b.jpg)
+![IMG20220912112510](https://user-images.githubusercontent.com/102149932/190676263-cbb5f6fe-bc50-440e-9884-6295893c82bd.jpg)
 
 We have concluded the sprint with a Retrospective Meeting and Peer Review.
 ![image](https://user-images.githubusercontent.com/102149932/190589710-5eb0eea6-7c0a-4613-8d05-9bdb6679b999.png)
