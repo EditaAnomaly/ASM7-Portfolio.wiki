@@ -25,7 +25,7 @@ It was becoming clear that our ideas are bundling over similar concepts. ......
 
 We then drew the ideas using.... Draw the Ideas: We used this method to sketch and explain how we see the idea. It helped us realized the differences and similarities of the same idea in our heads and thus, improve the concept.
 
-### Peer Review:
+We have concluded the sprint with a Retrospective Meeting and Peer Review.
 ![image](https://user-images.githubusercontent.com/102149932/190589710-5eb0eea6-7c0a-4613-8d05-9bdb6679b999.png)
 
 ## ➰ Sprint 2 
