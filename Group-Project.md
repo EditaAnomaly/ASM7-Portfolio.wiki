@@ -22,15 +22,16 @@ Ultimately, we felt stuck with the same ideas and decided that we need to push t
 ![dark_side](https://user-images.githubusercontent.com/102149932/190632178-6e77e2ad-b51b-419b-9002-5e4921f4a289.jpeg)Then, we reviewed the ideas one by one and tried to think of counter-solutions. It gave us a lot of interesting ideas, helped to come out of our shells and overall was well received by the team.
 
 It was becoming clear that our ideas are bundling over similar concepts, when we tried bundling them together we saw a pattern. Most of them were revolving around improving or building upon a shopping cart. Thus, we decided to develop it further and see where it gets us, we used Idea Drawing ([source](https://www.designkit.org/methods/get-visual)). Sketching illustrated the idea rapidly and helped in explaining how we see the idea to each other. It made us realized the differences and similarities of the same idea in our heads and thus, was vital in improving the concept.
-Therefore, the Smart Shopping Cart (Karel the Cart) were born.
-
+Therefore, the Smart Shopping Cart (Karel the Cart) was born.
 ![IMG-20220912-WA0006](https://user-images.githubusercontent.com/102149932/190676855-e437233f-2aa7-4b79-9161-f9ae9fe67ca2.jpg)
 ![IMG-20220912-WA0004](https://user-images.githubusercontent.com/102149932/190677415-479d8a53-33fb-477c-82ba-c50ddffdf9b6.jpg) ![IMG20220912112510](https://user-images.githubusercontent.com/102149932/190677184-6b6582cd-f18f-4276-a2af-1cad3cc74bcd.jpg)
 
+We listed all potential features and put them into a second client pitch [presentation](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Presentations/Second%20client%20pitch.pptx). We received valuable feedback from this pitch as we were encouraged to make it more technically feasible and viable for the business. Thus, this will be the focus of the next sprint.
+![image](https://user-images.githubusercontent.com/102149932/190678565-e77992ef-d1f1-4c06-a78e-be9b4fae07d8.png)
 
 We have concluded the sprint with a Retrospective Meeting and Peer Review.
 ![image](https://user-images.githubusercontent.com/102149932/190589710-5eb0eea6-7c0a-4613-8d05-9bdb6679b999.png)
 
 ## ➰ Sprint 2 
 Problem Tree: https://toolkits.dss.cloud/design/method-card/problem-tree-2/
-Design Thinking Venn Diagram: 
+Design Thinking Venn Diagram: Business (Viable), People (Desirable), Technology (Feasible) to be continues...🏗️
