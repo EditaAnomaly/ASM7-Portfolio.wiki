@@ -35,4 +35,4 @@ We have concluded the sprint with a Retrospective Meeting and Peer Review.
 
 ## ➰ Sprint 2 
 Problem Tree: https://toolkits.dss.cloud/design/method-card/problem-tree-2/
-Design Thinking Venn Diagram: Business (Viable), People (Desirable), Technology (Feasible) to be continues...🏗️
+Design Thinking Venn Diagram: Business (Viable), People (Desirable), Technology (Feasible) to be continued...🏗️
