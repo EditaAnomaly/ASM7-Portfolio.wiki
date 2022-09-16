@@ -6,7 +6,7 @@ satisfies business goals but also satisfies customer and user experience. Incorp
 ## ♨️ The Pressure Cooker
 The project began with the Pressure Cooker where within a week students were to come up and demo the potential ideas (prototypes) to the client and teachers. 
 
-## 🏃🏼‍♀️👟➰Sprint 1
+## ➰ Sprint 1
 Brainstorming and Ideation
 Venn Diagram: 
 The Dark Side: a method that pushes the boundaries and makes people think outside the box. It gave us a lot of interesting ideas, helped to come out of our shells and overall was well received by the team.
