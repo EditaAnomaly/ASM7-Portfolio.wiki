@@ -16,7 +16,7 @@ We came up with a variety of ideas that we later discussed and categorized.
 ![image](https://user-images.githubusercontent.com/102149932/190630090-43f8aca1-3521-43c6-aae6-5ae9e3c0ded6.png)
 We have filtered the most promising ones as per teams agreement and used sticky notes to see where they stand in regard to out three initial [topics](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Ideation/ven_diagram.jpeg).
 ![image](https://user-images.githubusercontent.com/102149932/190630413-59cf7215-38e0-4a72-83f9-08af0c9daeb9.png)
-
+Since we still could not decide or see one idea prevailing we also gathered inspiration from Dr Edward de Bono and his Six Thinking Hats of Parallel Thinking ([source](https://www.oventhal.com/blog/2019/5/20/dr-edward-de-bono)) and made a Pros and Cons table of the core ideas and openly discussed how we feel about them, their creative and technical potential etc. The ideation can be found [here](https://miro.com/app/board/uXjVPbushUI=/?share_link_id=477301292053).
 
 
 
