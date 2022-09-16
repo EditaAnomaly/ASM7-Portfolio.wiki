@@ -23,9 +23,11 @@ Ultimately, we felt stuck with the same ideas and decided that we need to push t
 
 It was becoming clear that our ideas are bundling over similar concepts, when we tried bundling them together we saw a pattern. Most of them were revolving around improving or building upon a shopping cart. Thus, we decided to develop it further and see where it gets us, we used Idea Drawing ([source](https://www.designkit.org/methods/get-visual)). Sketching illustrated the idea rapidly and helped in explaining how we see the idea to each other. It made us realized the differences and similarities of the same idea in our heads and thus, was vital in improving the concept.
 Therefore, the Smart Shopping Cart (Karel the Cart) were born.
-![IMG-20220912-WA0004](https://user-images.githubusercontent.com/102149932/190676254-025635e0-fd88-45c0-8b7b-5a9c3931337d.jpg)
-![IMG-20220912-WA0006](https://user-images.githubusercontent.com/102149932/190676260-99c07299-24e1-450b-a3ef-6153096a510b.jpg)
-![IMG20220912112510](https://user-images.githubusercontent.com/102149932/190676263-cbb5f6fe-bc50-440e-9884-6295893c82bd.jpg)
+
+![IMG-20220912-WA0006](https://user-images.githubusercontent.com/102149932/190676855-e437233f-2aa7-4b79-9161-f9ae9fe67ca2.jpg)
+![IMG-20220912-WA0004](https://user-images.githubusercontent.com/102149932/190676863-60166c9d-17bc-4313-ab98-0dbf3224d860.jpg)
+![IMG20220912112510](https://user-images.githubusercontent.com/102149932/190676873-86f62ab4-4ab4-4394-be3d-1db57217fd06.jpg)
+
 
 We have concluded the sprint with a Retrospective Meeting and Peer Review.
 ![image](https://user-images.githubusercontent.com/102149932/190589710-5eb0eea6-7c0a-4613-8d05-9bdb6679b999.png)
