@@ -27,6 +27,7 @@ Therefore, the Smart Shopping Cart (Karel the Cart) was born.
 ![IMG-20220912-WA0004](https://user-images.githubusercontent.com/102149932/190677415-479d8a53-33fb-477c-82ba-c50ddffdf9b6.jpg) ![IMG20220912112510](https://user-images.githubusercontent.com/102149932/190677184-6b6582cd-f18f-4276-a2af-1cad3cc74bcd.jpg)
 
 We listed all potential features and put them into a second client pitch [presentation](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Presentations/Second%20client%20pitch.pptx). We received valuable feedback from this pitch as we were encouraged to make it more technically feasible and viable for the business. Thus, this will be the focus of the next sprint.
+
 ![image](https://user-images.githubusercontent.com/102149932/190678565-e77992ef-d1f1-4c06-a78e-be9b4fae07d8.png)
 
 We have concluded the sprint with a Retrospective Meeting and Peer Review.
