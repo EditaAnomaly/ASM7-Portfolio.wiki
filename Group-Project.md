@@ -9,11 +9,19 @@ All the ideas were discussed and demoed among the team, we shared feedback and h
 Ideas were well received but it was clear to us that we need more research and more ideation to find the best fit for clients needs.
 
 ## ➰ Sprint 1
-We began the sprint with reviewing and processing the feedback received during the first pitch. The client encouraged the three ideas that each represent Navigation, Personalization and Gamification, thus we organized a brainstorming session to see whether we can come up with something that could connect these topics together. 
-Brainstorming and Ideation
-Venn Diagram: 
+We began the sprint with reviewing and processing the feedback received during the first pitch. Then we wend through several ideation sessions using various methods. Overall we were following the diamond principle of ideation.
+### Brainstorming and Ideation
+The client encouraged the three ideas that each represent Navigation, Personalization and Gamification, thus we organized a brainstorming session to see whether we can come up with something that could connect these topics together. Though adding other topics (sustainability and education were also discussed with the client) was allowed and encouraged too.
+We came up with a variety of ideas that we later discussed and categorized. 
+![image](https://user-images.githubusercontent.com/102149932/190629867-690597ec-3cf2-4c03-966d-d3f9107f51f4.png)
+
+
+
+
 The Dark Side: a method that pushes the boundaries and makes people think outside the box. It gave us a lot of interesting ideas, helped to come out of our shells and overall was well received by the team.
+
 Draw the Ideas: We used this method to sketch and explain how we see the idea. It helped us realized the differences and similarities of the same idea in our heads and thus, improve the concept.
+
 Problem Tree: https://toolkits.dss.cloud/design/method-card/problem-tree-2/
 Design Thinking Venn Diagram: 
 
