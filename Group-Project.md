@@ -5,6 +5,8 @@ satisfies business goals but also satisfies customer and user experience. Incorp
 
 ## ♨️ The Pressure Cooker
 The project began with the Pressure Cooker where within a week students had to come up and demo the potential ideas (prototypes) to the client and teachers. My team set up a trello board with Design Thinking Steps to help us work in guided way, however one week was enough to complete a full design thinking process, thus after initial research into existing trends and technologies, competitor analysis and looking into client philosophy we each came up with a quick idea and moved to make prototypes individually.
+![image](https://user-images.githubusercontent.com/102149932/190618671-6f818c8e-b864-4aab-92cf-523d31e08c41.png)
+
 
 ## ➰ Sprint 1
 Brainstorming and Ideation
