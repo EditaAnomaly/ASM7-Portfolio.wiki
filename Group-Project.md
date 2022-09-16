@@ -5,8 +5,9 @@ The group consists of 4 students. The goal is to recognize opportunities in reta
 The project began with the Pressure Cooker where within a week students had to come up and demo the potential ideas (prototypes) to the client and teachers. My team set up a trello board with Design Thinking Steps to help us work in guided way, however one week was enough to complete a full design thinking process, thus after initial research into existing trends and technologies, [competitor analysis](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Research/Jumbo%20Competitor%20Analysis.docx) and looking into client [philosophy](https://www.jumbo.com/service/het-bedrijf-jumbo/missie) we each came up with a quick idea and moved to make prototypes individually. 
 ![image](https://user-images.githubusercontent.com/102149932/190618671-6f818c8e-b864-4aab-92cf-523d31e08c41.png)
 I focused on the entertaining and fun shopping experience aspiration of Jumbo philosophy and decided to make a family-friendly application [prototype](https://www.figma.com/proto/GXwe8FAmzpg5Os99X6otXn/JumboRiddles?node-id=101%3A2&starting-point-node-id=101%3A2) that would involve children.
-![image](https://user-images.githubusercontent.com/102149932/190623062-f5561558-a009-4ea9-8895-752bf370393f.png)
-![image](https://user-images.githubusercontent.com/102149932/190623109-55f0463b-6845-41d8-8421-f92b7ff1d68c.png)
+![IMG20220916124650](https://user-images.githubusercontent.com/102149932/190623425-c8e91da2-3b22-410b-a95a-cc1026307a29.jpg)
+![IMG20220916124717](https://user-images.githubusercontent.com/102149932/190623426-05b8d75e-394a-4130-9cf4-a18cfa1cbd50.jpg)
+
 
 
 All the ideas were discussed and demoed among the team, we shared feedback and helped each other. Then, we made a pitch [presentation](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Presentations/First%20Pitch.pptx) for our first meeting with the client. 
