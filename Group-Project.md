@@ -25,7 +25,7 @@ It was becoming clear that our ideas are bundling over similar concepts, when we
 Therefore, the Smart Shopping Cart (Karel the Cart) were born.
 
 ![IMG-20220912-WA0006](https://user-images.githubusercontent.com/102149932/190676855-e437233f-2aa7-4b79-9161-f9ae9fe67ca2.jpg)
-![IMG-20220912-WA0004](https://user-images.githubusercontent.com/102149932/190677061-9ae48473-1f63-425b-859b-98142e9b88dd.jpg)![IMG20220912112510](https://user-images.githubusercontent.com/102149932/190677184-6b6582cd-f18f-4276-a2af-1cad3cc74bcd.jpg)
+![IMG-20220912-WA0004](https://user-images.githubusercontent.com/102149932/190677415-479d8a53-33fb-477c-82ba-c50ddffdf9b6.jpg) ![IMG20220912112510](https://user-images.githubusercontent.com/102149932/190677184-6b6582cd-f18f-4276-a2af-1cad3cc74bcd.jpg)
 
 
 We have concluded the sprint with a Retrospective Meeting and Peer Review.
