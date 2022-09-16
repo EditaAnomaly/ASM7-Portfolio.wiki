@@ -18,16 +18,16 @@ We have filtered the most promising ones as per teams agreement and used sticky 
 ![image](https://user-images.githubusercontent.com/102149932/190630413-59cf7215-38e0-4a72-83f9-08af0c9daeb9.png)
 Since we still could not decide or see one idea prevailing we also gathered inspiration from Dr Edward de Bono and his Six Thinking Hats of Parallel Thinking ([source](https://www.oventhal.com/blog/2019/5/20/dr-edward-de-bono)) and made a Pros and Cons table of the core ideas and openly discussed how we feel about them, their creative and technical potential etc. The ideation can be found [here](https://miro.com/app/board/uXjVPbushUI=/?share_link_id=477301292053).
 
+Ultimately, we felt stuck with the same ideas and decided that we need to push the boundaries further. I adviced team to use The Dark Side method ([source](https://toolkits.dss.cloud/design/method-card/dark-side/)). It made us think outside the box by inverting our problem, thus instead of thinking of ways to improve the shopping experience we ideated on how to make it worse. 
+![dark_side](https://user-images.githubusercontent.com/102149932/190632178-6e77e2ad-b51b-419b-9002-5e4921f4a289.jpeg)Then, we reviewed the ideas one by one and tried to think of counter-solutions. It gave us a lot of interesting ideas, helped to come out of our shells and overall was well received by the team.
 
+It was becoming clear that our ideas are bundling over similar concepts. ......
 
-The Dark Side: a method that pushes the boundaries and makes people think outside the box. It gave us a lot of interesting ideas, helped to come out of our shells and overall was well received by the team.
-
-Draw the Ideas: We used this method to sketch and explain how we see the idea. It helped us realized the differences and similarities of the same idea in our heads and thus, improve the concept.
-
-Problem Tree: https://toolkits.dss.cloud/design/method-card/problem-tree-2/
-Design Thinking Venn Diagram: 
-
+We then drew the ideas using.... Draw the Ideas: We used this method to sketch and explain how we see the idea. It helped us realized the differences and similarities of the same idea in our heads and thus, improve the concept.
 
 ### Peer Review:
 ![image](https://user-images.githubusercontent.com/102149932/190589710-5eb0eea6-7c0a-4613-8d05-9bdb6679b999.png)
 
+## ➰ Sprint 2 
+Problem Tree: https://toolkits.dss.cloud/design/method-card/problem-tree-2/
+Design Thinking Venn Diagram: 
