@@ -13,7 +13,9 @@ We began the sprint with reviewing and processing the feedback received during t
 ### Brainstorming and Ideation
 The client encouraged the three ideas that each represent Navigation, Personalization and Gamification, thus we organized a brainstorming session to see whether we can come up with something that could connect these topics together. Though adding other topics (sustainability and education were also discussed with the client) was allowed and encouraged too.
 We came up with a variety of ideas that we later discussed and categorized. 
-![image](https://user-images.githubusercontent.com/102149932/190629867-690597ec-3cf2-4c03-966d-d3f9107f51f4.png)
+![image](https://user-images.githubusercontent.com/102149932/190630090-43f8aca1-3521-43c6-aae6-5ae9e3c0ded6.png)
+We have filtered the most promising ones as per teams agreement and used sticky notes to see where they stand in regard to out three initial [topics](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Ideation/ven_diagram.jpeg).
+![image](https://user-images.githubusercontent.com/102149932/190630413-59cf7215-38e0-4a72-83f9-08af0c9daeb9.png)
 
 
 
