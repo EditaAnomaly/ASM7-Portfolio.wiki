@@ -35,4 +35,5 @@ We have concluded the sprint with a Retrospective Meeting and Peer Review.
 
 ## ➰ Sprint 2 
 Problem Tree: https://toolkits.dss.cloud/design/method-card/problem-tree-2/
+Defining Target Audience : https://www.designkit.org/methods/define-your-audience
 Design Thinking Venn Diagram: Business (Viable), People (Desirable), Technology (Feasible) to be continued...🏗️
