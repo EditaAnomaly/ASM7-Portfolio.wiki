@@ -36,4 +36,7 @@ We have concluded the sprint with a Retrospective Meeting and Peer Review.
 ## ➰ Sprint 2 
 Problem Tree: https://toolkits.dss.cloud/design/method-card/problem-tree-2/
 Defining Target Audience : https://www.designkit.org/methods/define-your-audience
-Design Thinking Venn Diagram: Business (Viable), People (Desirable), Technology (Feasible) to be continued...🏗️
+Design Thinking Venn Diagram: Business (Viable), People (Desirable), Technology (Feasible) 
+Don Norman’s Three Levels of Design ([source1](https://www.interaction-design.org/literature/article/donald-norman-s-three-levels-of-design))
+UX Pyramid ([source](https://syndicode.com/blog/the-ux-design-pyramid-with-the-user-needs/))
+to be continued...🏗️
