@@ -38,5 +38,7 @@ Problem Tree: https://toolkits.dss.cloud/design/method-card/problem-tree-2/
 Defining Target Audience : https://www.designkit.org/methods/define-your-audience
 Design Thinking Venn Diagram: Business (Viable), People (Desirable), Technology (Feasible) 
 Don Norman’s Three Levels of Design ([source1](https://www.interaction-design.org/literature/article/donald-norman-s-three-levels-of-design))
+Problem Definition, defining meaning WHY/WHAT/HOW and WHO/WHAT/WHY [source](https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/user-experience-and-experience-design)
+Problem statement : **Shoppers with allergies, intolerances and diets need to quickly identify threatening ingredients in products when grocery shopping because checking the ingredients list of each product can be frustrating, time consuming and inconvenient.** [source](https://www.interaction-design.org/literature/article/stage-2-in-the-design-thinking-process-define-the-problem-and-interpret-the-results#:~:text=A%20Point%20Of,insight.%20.%20.%20(compelling)%5D)
 UX Pyramid ([source](https://syndicode.com/blog/the-ux-design-pyramid-with-the-user-needs/))
 to be continued...🏗️
