@@ -36,9 +36,10 @@ We have concluded the sprint with a Retrospective Meeting and Peer Review.
 ## ➰ Sprint 2 
 We began by taking the received feedback into account. In order to make the our solution more feasible and desirable we used the Problem Tree ([source](https://toolkits.dss.cloud/design/method-card/problem-tree-2/)) method from Design Method Toolkit. We have tried to identify the problems that we are aiming to solve to help us focus our concept better by targeting one issue or one problem as a core. 
 ![problem_definition](https://user-images.githubusercontent.com/102149932/193031124-6784615f-7e9b-42b9-a235-9281f1b6ced1.jpeg)
-This method helped us see that we are focusing on Personalization and Efficiency (Convenience) of the shopping experience. We also came to a conclusion that we cannot simply make it more Personal and Convenient for all the shoppers as people are different
+This method helped us see that we are focusing on Personalization and Efficiency (Convenience) of the shopping experience. We also came to an agreement that we cannot simply make it more Personal and Convenient for all the shoppers as people are different and have different needs. This was also part of the feedback we received. 
 
-Defining Target Audience ([source](https://www.designkit.org/methods/define-your-audience))
+Therefore, we decided to narrow down or redefine our target audience and we us the Defining Target Audience ([source](https://www.designkit.org/methods/define-your-audience))
+
 Mapping user ecosystem to see where we can have most influence and which parties are connected or affected by the whole process. 
 ![Maping User Ecosystem](https://user-images.githubusercontent.com/102149932/193030484-0cdecb96-873c-40ad-b7c6-72e0989dc297.jpg)
 
