@@ -34,7 +34,8 @@ We have concluded the sprint with a Retrospective Meeting and Peer Review.
 ![image](https://user-images.githubusercontent.com/102149932/190589710-5eb0eea6-7c0a-4613-8d05-9bdb6679b999.png)
 
 ## ➰ Sprint 2 
-Problem Tree: https://toolkits.dss.cloud/design/method-card/problem-tree-2/
+We began by taking the received feedback into account. In order to make the our solution more feasible and desirable we used the Problem Tree ([source](https://toolkits.dss.cloud/design/method-card/problem-tree-2/)) method from Design Method Toolkit. We have tried to identify the problems that we are aiming to solve to help us focus our concept better by targeting one issue or one problem as a core. 
+
 Defining Target Audience : https://www.designkit.org/methods/define-your-audience
 Design Thinking Venn Diagram: Business (Viable), People (Desirable), Technology (Feasible) 
 Don Norman’s Three Levels of Design ([source1](https://www.interaction-design.org/literature/article/donald-norman-s-three-levels-of-design))
