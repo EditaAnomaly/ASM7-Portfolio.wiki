@@ -10,9 +10,7 @@ The main use of the application is the nearest charging station locator. There i
  
 ### Charging and Payment
 
-Goodbye to various charging cards - with the EnBW mobility+ app, you can conveniently start the charging process for your EV and, if you wish, pay directly via your smartphone. Basically, set up your EnBW mobility+ account and choose one of our specialized mobility tariffs. You can switch between our tariffs at any time to accommodate your needs. Now all you have to do is select a payment method and you’re ready to go! Use your app to monitor your charging progress and stop the charge once you have enough energy for your trip.
-
-Stay up to date with both your charging history and your charging costs. Review and check all your bills at any time. As one of the largest energy suppliers in Germany, the transparency and reliability of our services are important to us at EnBW mobility+.
+EnBW mobility+ app enables users to conveniently start the charging process and even pay directly via your smartphone. Users can monitor their charging progress and stop the charging once they have enough energy. Moreover, the charging history and costs can be reviewed and checked at any time.
 
 ### Testing an EV
 
