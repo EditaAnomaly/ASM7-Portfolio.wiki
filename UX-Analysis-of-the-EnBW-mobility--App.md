@@ -6,7 +6,7 @@ EnBW mobility+ is the smart all-in-one solution for an Electric Vehicle (EV) cop
 
 ### Charging Stations Locator
 
-Find the nearest charging stations in your area. It doesn’t matter if your EV trip leads you to Germany, Austria, Switzerland or other neighboring countries in Europe – with the EnBW mobility+ App you can easily find the next charging station in our widespread charging network. Thanks to a multitude of EnBW chargers and roaming partners you can reliably reach any destination with your EV. Our interactive map makes it easy for you to find free charging stations for electric cars in your area.
+The main use of the application is the nearest charging station locator. There is a widespread network of EnBW chargers and roaming partners in various European countries (Germany, Austria, Switzerland, France, Italy, Netherlands etc.). In addition, users can save or mark charging stations, see their availability and conveniently navigate to them using google map integration.
  
 ### Charging and Payment
 
