@@ -6,7 +6,7 @@ Next, We listed all the features of the Karel the smart cart and used Design Thi
 ![Design thinking Venn Diagram](https://user-images.githubusercontent.com/102149932/193030817-02d4b59c-bdb5-4df0-a0d7-ab8fce5c3f05.jpg)
 Once this was done we picked out all the features from Experience Innovation (Processes, Functional and Emotional innovation too) and grouped them. We realized this is the core of our solution, the main value of it. 
 ![After DT Venn diagram](https://user-images.githubusercontent.com/102149932/193030880-3fae5fbd-ecbf-4341-808d-c6c81073785c.jpg)
-We also came to an agreement that we cannot simply make it more Personal and Convenient for all the shoppers as people are different and have different needs. This was also part of the feedback we received during previous Sprint Review. 
+We also came to an agreement that we cannot simply make it more Personal and Convenient for all the shoppers as people are different and have different needs. It was also part of the feedback, we received during previous Sprint Review. 
 
 Therefore, we decided to narrow down or redefine our target audience and we used the Defining Target Audience ([source](https://www.designkit.org/methods/define-your-audience)) method kit.
 
