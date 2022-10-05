@@ -1,0 +1,1 @@
+UX Pyramid ([source](https://syndicode.com/blog/the-ux-design-pyramid-with-the-user-needs/))
