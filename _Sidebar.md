@@ -4,5 +4,5 @@
   * [➰ Sprint 1](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/%E2%9E%B0-Sprint-1)
   * [➰ Sprint 2](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/%E2%9E%B0-Sprint-2)
 * [Individual Project](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Individual-Project)
-  * "Cookbook, but not a cookbook..."
-  * UX analysis of "mobility+" app
+  * ["Cookbook, but not a cookbook..."]()
+  * [UX analysis of EnBW mobility+ app](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/UX-Analysis-of-the-EnBW-mobility--App)
