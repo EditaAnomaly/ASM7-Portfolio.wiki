@@ -4,14 +4,14 @@ This method helped us see that we are focusing on Personalization and Efficiency
 
 Next, We listed all the features of the Karel the smart cart and used Design Thinking Venn Diagram to map the features by being most Viable for business, Desirable for people and technically feasible. 
 ![Design thinking Venn Diagram](https://user-images.githubusercontent.com/102149932/193030817-02d4b59c-bdb5-4df0-a0d7-ab8fce5c3f05.jpg)
-Once this was done we picked out all the features from Experience Innovation (Processes, Functional and Emotional innovation too) and grouped them. We realized this is the core of our solution, the main value of it. 
+Once this was done we picked out all the features from Experience Innovation (Processes, Functional and Emotional innovation too) and grouped them. We realized the experience is the very core of our solution, the main value of it. This also meant we should narrow down our target audience, which was also part of our feedback in the previous sprint.
 ![After DT Venn diagram](https://user-images.githubusercontent.com/102149932/193030880-3fae5fbd-ecbf-4341-808d-c6c81073785c.jpg)
-We also came to an agreement that we cannot simply make it more Personal and Convenient for all the shoppers as people are different and have different needs. It was also part of the feedback, we received during previous Sprint Review. 
 
-Therefore, we decided to narrow down or redefine our target audience and we used the Defining Target Audience ([source](https://www.designkit.org/methods/define-your-audience)) method kit.
 
-Mapping user ecosystem to see where we can have most influence and which parties are connected or affected by the whole process. 
+Therefore, we decided to redefine our target audience and we used the Defining Target Audience ([source](https://www.designkit.org/methods/define-your-audience)) method kit. We focused on people with dietary restrictions and mapped their ecosystem to see where we can have most influence and which parties are connected or affected by the whole process. 
 ![Maping User Ecosystem](https://user-images.githubusercontent.com/102149932/193030484-0cdecb96-873c-40ad-b7c6-72e0989dc297.jpg)
+
+
 
 Don Norman’s Three Levels of Design ([source](https://www.interaction-design.org/literature/article/donald-norman-s-three-levels-of-design))
 
