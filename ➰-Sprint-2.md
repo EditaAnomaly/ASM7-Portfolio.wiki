@@ -19,5 +19,4 @@ Problem Definition, defining meaning WHY/WHAT/HOW and WHO/WHAT/WHY [source](http
 
 Problem statement : **Shoppers with allergies, intolerances and diets need to quickly identify threatening ingredients in products when grocery shopping because checking the ingredients list of each product can be frustrating, time consuming and inconvenient.** [source](https://www.interaction-design.org/literature/article/stage-2-in-the-design-thinking-process-define-the-problem-and-interpret-the-results#:~:text=A%20Point%20Of,insight.%20.%20.%20(compelling)%5D)
 
-UX Pyramid ([source](https://syndicode.com/blog/the-ux-design-pyramid-with-the-user-needs/))
 to be continued...🏗️
