@@ -20,9 +20,9 @@ Personas are examples of our target audience and represent different genders, ag
 
 Furthermore, we tried applying **Don Norman’s Three Levels of Design** ([source](https://www.interaction-design.org/literature/article/donald-norman-s-three-levels-of-design)) to our solutions that was slowly taking shape, we made 3 personas and tried looking at our solution through their eyes. However, this method did not provide very useful insights, perhaps we should revisit it in the future once our design is taking shape and we can test with actual users.
 
-Last but not least, we looked back at out Problem definition, for this we used **defining meaning WHY/WHAT/HOW and WHO/WHAT/WHY** [source](https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/user-experience-and-experience-design).
-![WHOWHATWHY](https://user-images.githubusercontent.com/102149932/194555987-2b18d235-218f-4534-a3ab-8173ab8937a5.jpg)
-Visually stating the problems, the audience, why we want to do this helped us better define our **problem statement** too ([source](https://www.interaction-design.org/literature/article/stage-2-in-the-design-thinking-process-define-the-problem-and-interpret-the-results#:~:text=A%20Point%20Of,insight.%20.%20.%20(compelling)%5D))).
+Last but not least, we looked back at out Problem definition, for this we used **defining meaning WHY/WHAT/HOW and WHO/WHAT/WHY** ([source](https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/user-experience-and-experience-design).
+![WHOWHATWHY](https://user-images.githubusercontent.com/102149932/194555987-2b18d235-218f-4534-a3ab-8173ab8937a5.jpg)).
+Visually stating the problems, the audience, why we want to do this helped us better define our **problem statement** too ([source](https://www.interaction-design.org/literature/article/stage-2-in-the-design-thinking-process-define-the-problem-and-interpret-the-results#:~:text=A%20Point%20Of,insight.%20.%20.%20(compelling)%5D)).
 
 _**Shoppers with allergies, intolerances and diets need to quickly identify threatening ingredients in products when grocery shopping because checking the ingredients list of each product can be frustrating, time consuming and inconvenient.**_ 
 
