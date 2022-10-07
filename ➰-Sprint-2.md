@@ -11,7 +11,7 @@ We realized the experience innovation should be at the very core of our solution
 
 Next step was to redefine our target audience and to help achieve this we used the **Defining Target Audience** ([source](https://www.designkit.org/methods/define-your-audience)) method kit. We focused on people with dietary restrictions and mapped their **ecosystem **to see where we can have most influence and which parties are connected or affected by the whole process. 
 ![Maping User Ecosystem](https://user-images.githubusercontent.com/102149932/193030484-0cdecb96-873c-40ad-b7c6-72e0989dc297.jpg)
-The ecosystem inspired us to walk around the campus and ask students and teachers about the 
+The ecosystem inspired us to walk around the campus and ask students and teachers that fit our target audience for their feedback and opinion. The results can be found [here](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Group-Project)in the repository.
 
 
 Don Norman’s Three Levels of Design ([source](https://www.interaction-design.org/literature/article/donald-norman-s-three-levels-of-design))
