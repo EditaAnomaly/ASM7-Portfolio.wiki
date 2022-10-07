@@ -26,4 +26,8 @@ Visually stating the problems, the audience, why we want to do this helped us be
 
 _**Shoppers with allergies, intolerances and diets need to quickly identify threatening ingredients in products when grocery shopping because checking the ingredients list of each product can be frustrating, time consuming and inconvenient.**_ 
 
-to be continued...🏗️
+We were very pleased with our efforts, the only thing left was explaining this journey well to the client and teachers. To help achieve that we made a paper prototype and prepared a [presentation](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Presentations/Sprint%202%20demo.pptx) for the Sprint Demo meeting. 
+![paper prototypes](https://user-images.githubusercontent.com/102149932/194557680-789463a5-93d8-4ba2-8e07-58d461d7029f.jpg)
+
+The presentation was well received and the work will continue in this direction. We finished the Sprint with a Retrospective meeting where we discussed what is working well, what is holding us back and what issues we foresee in the future. Then we all filled in the Peer Review and updated our trello board.
+![image](https://user-images.githubusercontent.com/102149932/194558156-1db7df86-f01a-4e4c-81a8-2979c419f008.png)
