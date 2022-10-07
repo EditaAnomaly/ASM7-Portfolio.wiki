@@ -11,12 +11,17 @@ We realized the experience innovation should be at the very core of our solution
 
 Next step was to redefine our target audience and to help achieve this we used the **Defining Target Audience** ([source](https://www.designkit.org/methods/define-your-audience)) method kit. We focused on people with dietary restrictions and mapped their **ecosystem ** to see where we can have most influence and which parties are connected or affected by the whole process. 
 ![Maping User Ecosystem](https://user-images.githubusercontent.com/102149932/193030484-0cdecb96-873c-40ad-b7c6-72e0989dc297.jpg)
-The ecosystem inspired us to walk around the campus and ask students and teachers that fit our target audience for their feedback and opinion. The results can be found [here](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Research/Interviews.docx) in the repository.
+The ecosystem inspired us to walk around the campus and ask students and teachers that fit our target audience for their feedback and opinion. The results of the **interviews **can be found [here](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Research/Interviews.docx) in the repository.
+In addition, I have sought people's opinion in Vegan group channels on social media. Together with the interviews it proved to be very useful and even inspiring to us to continue in this direction. The application was mostly well received and people were eager to learn more about it or even try it out.
 
+Using the inspiration gathered through the interviews and social media channels as well as our own open discussions (some team members also fit the target audience), we created **three personas** (Arjen below, [Lisa](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Empathize/Lisa%20intolerant%20socialite.png) and [Tim](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Empathize/Tim%20timid%20alergist.png)). 
+![Arjen the Vegan](https://user-images.githubusercontent.com/102149932/194553573-5b289ce8-9466-476b-9c43-a7df8486a7da.png)
+Personas are examples of our target audience and represent different genders, age groups and personalities.
 
-Don Norman’s Three Levels of Design ([source](https://www.interaction-design.org/literature/article/donald-norman-s-three-levels-of-design))
+Furthermore, we tried applying **Don Norman’s Three Levels of Design** ([source](https://www.interaction-design.org/literature/article/donald-norman-s-three-levels-of-design)) to our solutions that was slowly taking shape, we made 3 personas and tried looking at our solution through their eyes. However, this method did not provide very useful insights, perhaps we should revisit it in the future once our design is taking shape and we can test with actual users.
 
-Problem Definition, defining meaning WHY/WHAT/HOW and WHO/WHAT/WHY [source](https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/user-experience-and-experience-design)
+Last but not least, we looked back at out Problem definition, for this we used **defining meaning WHY/WHAT/HOW and WHO/WHAT/WHY** [source](https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/user-experience-and-experience-design)
+
 
 Problem statement : **Shoppers with allergies, intolerances and diets need to quickly identify threatening ingredients in products when grocery shopping because checking the ingredients list of each product can be frustrating, time consuming and inconvenient.** [source](https://www.interaction-design.org/literature/article/stage-2-in-the-design-thinking-process-define-the-problem-and-interpret-the-results#:~:text=A%20Point%20Of,insight.%20.%20.%20(compelling)%5D)
 
