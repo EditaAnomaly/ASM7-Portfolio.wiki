@@ -14,8 +14,4 @@ EnBW mobility+ app enables users to conveniently start the charging process and 
 
 ### Test driving any EV
 
-Needs research and edit: "Are you considering making the leap into electric mobility, but not quite sure yet? Find out by using your combustion engine car to virtually test drive an EV of your liking – why not try out a Tesla? Start the simulation in your EnBW mobility+ App. Choose from a comprehensive pool of all currently available EVs to find the perfect electric ride for your mobility profile. From a compact Renault ZOE or the classic BMW i3 to a fancy Tesla Model S – take your time to make in-depth comparisons of different cars and how they match your profile."
-At a glance:
-• Choose from all electric vehicles currently available
-• Simulate an EV drive with your conventional car
-• See if the tested car fits your needs or find a better match based on the result of your simulation.
+For the users interested in a new EV, there is an option to virtually test drive an EV of their liking. They can choose from a comprehensive pool of all currently available EVs to simulate a preferred EV drive with their conventional car make in-depth comparisons of different vehicles and how they match their profile.
