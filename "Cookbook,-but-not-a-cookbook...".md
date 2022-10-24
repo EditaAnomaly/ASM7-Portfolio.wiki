@@ -20,7 +20,8 @@ The Problem: Vegan lifestyle beginners are struggling to cook plant based meals 
 For this phase I involved other people to help me bring in more ideas.. 
 
 ### 👩🏻‍🔧✂️ Prototype Phase 
+Once I decided on the idea I want to implement, I started drawing sketches of what the solution may look like. In, addition I made digital prototypes...
 
 ### 👩🏻‍💻📱 Implement Phase 
-
+Time to start developing the core of the solution to create a POC that carries the idea across...
 to be continued...🚧
