@@ -14,7 +14,7 @@ The findings gave me enough information to better define my target audience as p
 
 Target Audience: Vegan Lifestyle Beginners 🥕
 
-The Problem: Vegan lifestyle beginners are struggling to cook plant based meals that are tasty and nutritionally balanced. 🍐🍅🫑🍇🍈
+The Problem: Vegan lifestyle beginners are struggling to cook plant based meals that are tasty and nutritionally balanced. 🍅🍇
 
 ### Ideation Phase
 For this phase I involved other people to help me bring in more ideas.. to be continued...🚧
