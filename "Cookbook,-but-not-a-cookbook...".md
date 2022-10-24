@@ -16,11 +16,11 @@ Target Audience: Vegan Lifestyle Beginners 🥕
 
 The Problem: Vegan lifestyle beginners are struggling to cook plant based meals that are tasty and nutritionally balanced 🍇
 
-### 👩🏻‍🎨 Ideate Phase
+### 👩🏻‍🎨💡 Ideate Phase
 For this phase I involved other people to help me bring in more ideas.. 
 
-### 👩🏻‍🔧 Prototype Phase 
+### 👩🏻‍🔧✂️ Prototype Phase 
 
-### 👩🏻‍💻 Implement Phase 
+### 👩🏻‍💻📱 Implement Phase 
 
 to be continued...🚧
