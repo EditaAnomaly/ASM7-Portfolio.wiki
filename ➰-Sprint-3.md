@@ -7,10 +7,11 @@ During the last week, we began working on Technical Prototypes too, so we could 
 Moreover, we noticed during the Sprint Reviews as well as the intermediary meetings with stakeholders, that our solution still gets misunderstood. Later one on one talks with teachers only confirmed that and we were suggested to find tools to explain it better, give it more context. 
 
 Therefore, we decided to give it one more go. Half the team worked on [Customer Journeys](https://github.com/EditaAnomaly/ASM7-Portfolio/tree/main/Group%20Project/Empathize) for our personas that can be located in empathize folder of the repository. One example is: 
-https://github.com/EditaAnomaly/ASM7-Portfolio/tree/main/Group%20Project/Empathize
+![Customer Journey Map - Lisa](https://user-images.githubusercontent.com/102149932/197801009-051d8f0a-2f6e-4af8-94c5-0ff3cdfa80ad.png)
 
+The Customer Journeys should help us explain the concept better and improve the demo of prototype by providing more context. 
 
-
+In the meantime the other two members worked on the Flutter prototype.
 To be continued..🏗️
 
 To be done : UX Pyramid ([source](https://syndicode.com/blog/the-ux-design-pyramid-with-the-user-needs/))
