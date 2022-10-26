@@ -46,6 +46,7 @@ The way user interacts with the application is quite intuitive. The gestures are
 
 ## 7 Factors Describing User Experience
 The table bellow has been made analyzing the ENWB mobility+ mobile android application, it consists of both positive and negative features per each factor.
+
 ![image](https://user-images.githubusercontent.com/102149932/197977888-f11d48f1-9a93-44e0-b0a3-b04b2cc8f2ea.png)
 
 
