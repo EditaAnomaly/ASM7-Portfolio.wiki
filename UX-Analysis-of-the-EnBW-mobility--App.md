@@ -1,3 +1,5 @@
+
+![image](https://user-images.githubusercontent.com/102149932/197959639-1c893cd4-aa87-432e-87c5-a6c3ffc378b0.png)
 EnBW mobility+ is the smart all-in-one solution for an Electric Vehicle (EV) copilot offers three functions in one app:
 
 1. Searching charging stations nearby
