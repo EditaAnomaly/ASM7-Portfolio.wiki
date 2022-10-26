@@ -44,3 +44,7 @@ Application is used constantly on the long trips (depending on the battery capac
 ### 5D: Behavior
 The way user interacts with the application is quite intuitive. The gestures are familiar as well as most icons (i.e., hamburger menu). The whole interaction can be split into three sections: before the drive, during and after. First, user can plan the trip, 'heart' favorite destinations and calculate expected duration. During the drive, user may want to check if the charger is still available and adjust the destination if needed. After the trip a user may check the invoice and the charging costs. The application really fits into the natural user behavior around EV charging and navigation during the trip. 
 
+## 7 Factors Describing User Experience
+The table bellow has been made analyzing the ENWB mobility+ mobile android application, it consists of both positive and negative features per each factor.
+![image](https://user-images.githubusercontent.com/102149932/197977367-841d09da-9d3d-437b-bf5c-1555108ccc23.png)
+
