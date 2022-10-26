@@ -14,4 +14,4 @@ The Customer Journeys should help us explain the concept better and improve the 
 In the meantime the other two members worked on the Flutter prototype.
 To be continued..🏗️
 
-To be done : UX Pyramid ([source](https://syndicode.com/blog/the-ux-design-pyramid-with-the-user-needs/))
+To be done in next sprint : UX Pyramid ([source](https://syndicode.com/blog/the-ux-design-pyramid-with-the-user-needs/)) and more ideation
