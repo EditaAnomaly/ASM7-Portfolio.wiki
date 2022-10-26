@@ -21,8 +21,9 @@ For the users interested in a new EV, there is an option to virtually test drive
 
 For the UX analysis of the application several methods/frameworks acknowledged in design community have been chosen. The focus is on EV charging and navigation aspects of the app (1. and 2.).
 
-![not logged menu](https://user-images.githubusercontent.com/102149932/197960742-3612d103-7731-421d-a9cc-30077f80ea46.jpg)
-![profile](https://user-images.githubusercontent.com/102149932/197960776-b9d5dce4-d0b5-4cfb-b2d6-8ad7a8c5658d.jpg)
-![route to station](https://user-images.githubusercontent.com/102149932/197960828-a65a11a5-87fb-4884-9db1-5301dbc93612.jpg)
+![not logged menu](https://user-images.githubusercontent.com/102149932/197961644-8936af5d-67c9-48c1-861f-39a5538a5b8e.jpg)
+![profile](https://user-images.githubusercontent.com/102149932/197961680-808d70e9-cb65-46db-b5cb-987bdda9a1d2.jpg)
+![route to station](https://user-images.githubusercontent.com/102149932/197961702-112f14b7-1ea9-47c8-a4b8-89b781a45d58.jpg)
+
 
 
