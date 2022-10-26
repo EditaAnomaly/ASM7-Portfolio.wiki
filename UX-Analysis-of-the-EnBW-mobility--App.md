@@ -25,3 +25,28 @@ Here are some example snippets from the application: the main menu, profile and 
 ![route to station](https://user-images.githubusercontent.com/102149932/197962155-43f3dc86-4023-40a2-8d13-bb67625b4ef9.jpg)
 
 For the UX analysis of the application several methods/frameworks acknowledged in design community have been chosen. The focus is on EV charging and navigation aspects of the app (1. and 2.).
+
+### The 5 dimensions of Interaction Design
+The dimensions helped understand what user interaction the application involves. Gillian Crampton Smith first introduced the concept of an interaction design language with four dimensions, later Kevin Silver added the fifth. It is a frequently used approach to evaluate or analyze the design of various products.
+
+## 1D: Words
+Every major icon and button have a small text underneath or next to it. It helps users to understand what the icon or a button means and does. The text is kept small and precise. It is helpful and not Intrusive. There are a few that do not have an explanation yet but by the time user reaches it, it was already introduced to them. Thus, the text is helping a user learn how to navigate the application but is omitted where it is not needed or is repetitive.
+ 
+## 2D: Visual representations
+As mentioned above some icons complement the text and vice versa. Icons like a download document, settings and FAQ are very clear and may not require addition text, though it is probably added to maintain the fluent design of the application.  
+Figure 4. Icon examples, clear, supplementary and not so clear.
+In the middle image history and tariffs would not be clear without the text, however, the image on the right orange euro icon looks like a button, but it is not. Perhaps, it marks that the invoice has been paid, though a user should not be guessing its meaning.
+
+## 3D: Physical objects or space
+The application is mostly used in the car, right before the drive or even during it. There is one very convenient option that enables a user to set up the navigation to the chosen charging station by directly passing its coordinates to google maps (icon marked yellow in the image below). Google maps can be connected to the main car screen via Android Auto, which rather automates the process even more. 
+This is a good design as when a user is driving minimal interaction is what they need. What would make it even more convenient if the app could be used directly with Android Auto.
+In addition, the application tries to mimic natural navigation gestures. For instance, swiping from left will go back one screen in Android while it does not on apple device, as it is not a natural gesture.
+
+4D: Time
+Application is used constantly on the long trips (depending on the battery capacity of the EV and frequency of stops). During average trips (within country) a user might need it once or twice for a limited time only. It is extremely reliable and important, however, it should become irrelevant in the future as more and more stations will be present and marked appropriately across the globe. 
+The application is meant to be used in the car, thus the interaction should be rather minimal not to distract the driver. There are no sounds in the application, which is a good thing for this particular case.
+Opening an application as well as zooming in and out of the map has a nice quick animation effect that gives a smoother feeling of interaction with an application.
+
+5D: Behavior
+The way user interacts with the application is quite intuitive. The gestures are familiar as well as most icons (i.e., hamburger menu). The whole interaction can be split into three sections: before the drive, during and after. First, user can plan the trip, highlight favorite destination and calculate expected duration. During the drive, user may want to check if the charger is still available and adjust the destination if needed. After the trip a user may check the invoice and the charging costs. The application really fits into the natural user behavior around EV charging and navigation during the trip. 
+
