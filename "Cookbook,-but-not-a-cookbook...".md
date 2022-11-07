@@ -18,7 +18,10 @@ The Problem: Vegan lifestyle beginners are struggling to cook plant based meals 
 
 ### 👩🏻‍🎨💡 Ideate Phase
 For this phase I involved other people to help me bring in more ideas. My former partner in Smart Mobile (semester 4) and my current partner. Before ideation I explained the context, provided target audience and the problems discovered through research phase. Also, brought the main problem to light. 
-Ideation took about 30-45 min and we simply wrote out our ideas, which we later discussed in detail to make sure our thoughts are getting across. The file with all the generated ideas can be found in IP section of the repository - [Ideation](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Individual%20Project/IP%20app/Cookbook%20Ideation.docx). 
+Ideation took about 30-45 min and we simply wrote out our ideas, which we later discussed in detail to make sure our thoughts are getting across. 
+
+The file with all the generated ideas can be found in IP section of the repository - [Ideation](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Individual%20Project/IP%20app/Cookbook%20Ideation.docx). 
+
 Next step was selecting the main idea or several ideas for wireframe or prototype making. I selected four ideas to exercise and presented them to the class for feedback. 
 
 ### 👩🏻‍🔧✂️ Prototype Phase 
