@@ -50,4 +50,6 @@ The table bellow has been made analyzing the ENWB mobility+ mobile android appli
 ![image](https://user-images.githubusercontent.com/102149932/197977888-f11d48f1-9a93-44e0-b0a3-b04b2cc8f2ea.png)
 
 ## Don Norman's Principles of Interaction Design
+![image](https://user-images.githubusercontent.com/102149932/200393497-ddfc3e37-7b5a-463e-be1a-4469ae94a05d.png)
+
 To be continued...🏗️
