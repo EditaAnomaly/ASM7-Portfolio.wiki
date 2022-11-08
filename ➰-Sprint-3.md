@@ -11,6 +11,11 @@ Therefore, we decided to give it one more go. Half the team worked on [Customer 
 
 The Customer Journeys should help us explain the concept better and improve the demo of prototype by providing more context. 
 
+In the meantime the other two members worked on the Flutter prototype. We implemented a scanner functionality and a pop-up using the API received from the client. The application recognizes Jumbo product barcodes and returns the allergen information.
+
+We demoed both prototypes to the client (technical and UI) and used the customer journeys In the meantime the other two members worked on the Flutter prototype. We implemented a scanner functionality and a pop-up using the API received from the client. The application recognizes Jumbo product barcodes and returns the allergen information.
+
+
 In the meantime the other two members worked on the Flutter prototype.
 To be continued..🏗️
 
