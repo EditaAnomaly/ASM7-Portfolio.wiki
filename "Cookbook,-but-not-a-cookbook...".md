@@ -22,7 +22,18 @@ Ideation took about 30-45 min and we simply wrote out our ideas, which we later 
 
 The file with all the generated ideas can be found in IP section of the repository - [Ideation](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Individual%20Project/IP%20app/Cookbook%20Ideation.docx). 
 
-Next step was selecting the main idea or several ideas for wireframe or prototype making. I selected four ideas to exercise and presented them to the class for feedback. 
+Next step was selecting the main idea or several ideas for wireframe or prototype making. I review all the ideas, some I combined and in the end was stuck with the four ideas. I worked them out a bit more and added some ✨spark✨ to it. Here are the main ones:
+
+* **Apprenticeshaap 🐏**
+Sheep themed (because users eat no animals) application that serves a social platform bringing vegans together. The idea is that old time vegans could help beginners get going by offering moral support and much needed cooking advice. There could be a level system (rep points for suggestions and their uses), users could endorse each other too. 
+* **Yoda App/ I am Groot app <Vegan challenge app> 🌱👽**
+The app would offer cooking challenges for beginners, by encouraging them to veganize known meals. Challenges get more difficult overtime, i.e. from making a vegan burger from beans to making vegan cheese from cashews and nutritional yeast. It has a strong educational aspect and encourages users to be actively involved outside the app. A baby Yoda or Groot could be great guides or trainers by adding some fun and color to the application. Users would keep a log of their progress by adding a picture as proof for each completed challenge. This way they could also see themselves improve overtime.
+* **Fridge App 🐧** 
+This app would help users come up with meals from the ingredients that they have. It would also help keep track of their groceries. The app would look like a fridge, with a penguin Willy living in there, informing about the groceries level or recipes. Though, it requires careful consideration about implementation details (other ingredients like: oils, sauces, spices, herbs etc.) 
+* **Recipe “translator” 🦉**
+This application would require users to copy in a recipe they would like, and the app would highlight non-vegan ingredients in it as well as offer relevant replacements. Other users could recommend the replacements to help share the knowledge.
+
+Eventually, I used the feedback session to presented them to the class and ask for feedback. 
 
 ### 👩🏻‍🔧✂️ Prototype Phase 
 Once I decided on the idea I want to implement, I started drawing sketches of what the solution may look like. In, addition I made digital prototypes...
