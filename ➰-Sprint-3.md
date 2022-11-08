@@ -15,8 +15,6 @@ In the meantime the other two members worked on the Flutter prototype. We implem
 
 We demoed both prototypes to the client (technical and UI) and used the customer journeys In the meantime the other two members worked on the Flutter prototype. We implemented a scanner functionality and a pop-up using the API received from the client. The application recognizes Jumbo product barcodes and returns the allergen information.
 
-
-In the meantime the other two members worked on the Flutter prototype.
 To be continued..🏗️
 
 To be done in next sprint : UX Pyramid ([source](https://syndicode.com/blog/the-ux-design-pyramid-with-the-user-needs/)) and more ideation
