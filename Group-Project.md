@@ -12,3 +12,5 @@ How Karel turned in to an application for people with dietary restrictions.
 
 ## [➰ Sprint 3](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/%E2%9E%B0-Sprint-3)
 to be continued...🏗️
+
+## [➰ Sprint 4](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Sprint-4)
