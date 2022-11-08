@@ -13,7 +13,7 @@ The Customer Journeys should help us explain the concept better and improve the 
 
 In the meantime the other two members worked on the Flutter prototype. We implemented a scanner functionality and a pop-up using the API received from the client. The application recognizes Jumbo product barcodes and returns the allergen information.
 
-We demoed both prototypes to the client (technical and UI) and used the customer journeys to illustrate potential use better. The [presentation]() and demo was well received. 
+We demoed both prototypes to the client (technical and UI) and used the customer journeys to illustrate potential use better. The [presentation](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Presentations/Sprint%203%20demo.pptx) and demo was well received. 
 
 Next we plan to ideate for more inspiration on Conscious Consumerism. 
 
