@@ -15,8 +15,5 @@ In the meantime the other two members worked on the Flutter prototype. We implem
 
 We demoed both prototypes to the client (technical and UI) and used the customer journeys to illustrate potential use better. The [presentation](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Presentations/Sprint%203%20demo.pptx) and demo was well received. 
 
-Next we plan to ideate for more inspiration on Conscious Consumerism. 
-
-To be continued..🏗️
-
-To be done in next sprint : UX Pyramid ([source](https://syndicode.com/blog/the-ux-design-pyramid-with-the-user-needs/)) and more ideation
+Finally, we finished the sprint with a retrospective and peer review. 
+![image](https://user-images.githubusercontent.com/102149932/200605828-2ebe3c7a-d397-47ec-96c6-ca25d7f1f5c2.png)
