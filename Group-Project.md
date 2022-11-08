@@ -8,9 +8,10 @@ Getting to know the team and first collaboration.
 Karel the Smart Cart and how we got there.
 
 ## [➰ Sprint 2](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/%E2%9E%B0-Sprint-2)
-How Karel turned in to an application for people with dietary restrictions.
+How Karel turned into an application for people with dietary restrictions.
 
 ## [➰ Sprint 3](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/%E2%9E%B0-Sprint-3)
-to be continued...🏗️
+Design and technology development on the application for people with dietary restrictions.
 
 ## [➰ Sprint 4](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Sprint-4)
+to be continued...🏗️
