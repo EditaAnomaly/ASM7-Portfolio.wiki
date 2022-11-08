@@ -18,6 +18,8 @@ The following skills should be developed during the course of this semester.
 
 # Contents
 ### [Group Project](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Group-Project)
+The group consists of 4 students. The goal is to recognize opportunities in retail and offer a solution that would enhance the grocery shopping experience. The client is a Jumbo supermarket, though students are free to to find solutions beyond one supermarket chain.
+
 ### [Individual project](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Individual-Project)
 
 # About Me
