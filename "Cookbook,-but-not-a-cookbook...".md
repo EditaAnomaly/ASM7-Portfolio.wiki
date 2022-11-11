@@ -33,10 +33,16 @@ This app would help users come up with meals from the ingredients that they have
 * **Recipe “translator” 🦉**
 This application would require users to copy in a recipe they would like, and the app would highlight non-vegan ingredients in it as well as offer relevant replacements. Other users could recommend the replacements to help share the knowledge.
 
-Eventually, I used the feedback session to presented them to the class and ask for feedback. 
+In the end I selected the Vegan Challenge App 🌱👽 as I could take the teachers feedback into account (basing it on a famous person and encouraging users to stay with the diet). It was well received by my peers and also is my favorite idea, as I strongly believe that people need to put individual effort during their transition if there is any hope they will do it well.
 
 ### 👩🏻‍🔧✂️ Prototype Phase 
-Once I decided on the idea I want to implement, I started drawing sketches of what the solution may look like. In, addition I made digital prototypes...
+Once I decided on the idea I want to implement, I started drawing sketches of what the solution may look like. 
+![image](https://user-images.githubusercontent.com/102149932/201358796-4ac952ba-6eea-426e-b07f-46e5b6374c00.png)
+![image](https://user-images.githubusercontent.com/102149932/201358807-66441da4-2f72-4870-b047-c56abb408f69.png)
+
+Next, I started on the [digital prototype](https://www.figma.com/proto/I2S52oMH4SnkzM1zpdOBGd/Untitled?node-id=3%3A63&scaling=scale-down&page-id=0%3A1&starting-point-node-id=3%3A63&show-proto-sidebar=1) as it would enable me to present my idea better to others and receive useful feedback. 
+
+Still work in progress...🏗️
 
 ### 👩🏻‍💻📱 Implement Phase 
 Time to start developing the core of the solution to create a POC that carries the idea across...
