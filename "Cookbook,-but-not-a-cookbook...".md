@@ -33,6 +33,8 @@ This app would help users come up with meals from the ingredients that they have
 * **Recipe “translator” 🦉**
 This application would require users to copy in a recipe they would like, and the app would highlight non-vegan ingredients in it as well as offer relevant replacements. Other users could recommend the replacements to help share the knowledge.
 
+I presented my idea to my peers and it was well received, the [presentation](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Individual%20Project/IP%20app/Presentation01.pptx) is in the repository.
+
 In the end I selected the Vegan Challenge App 🌱👽 as I could take the teachers feedback into account (basing it on a famous person and encouraging users to stay with the diet). It was well received by my peers and also is my favorite idea, as I strongly believe that people need to put individual effort during their transition if there is any hope they will do it well.
 
 ### 👩🏻‍🔧✂️ Prototype Phase 
