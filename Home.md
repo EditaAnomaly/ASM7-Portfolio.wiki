@@ -33,7 +33,7 @@ Individual project is done alone and there were cases provided that we could cho
 The workshops are organized by the teachers on a bi-weekly basis. They are usually technical and encourages us to research and practice specific topics.
 
 # About Me
-I am a chronic overthinker that sparks up during collaboration and idea sharing. I love playing video games 🎮, reading books📚 and spending time with my furry family (Joey 🐈 Chloe 🐕 and Ollie) be it outside hiking or chilling on the couch with Movies or Series. 
+I am a chronic overthinker that sparks up during collaboration and idea sharing. I love playing video games 🎮, reading books📚 and spending time with my furry family (Joey 🐈 Chloe 🐕 and Ollie 🐈‍⬛) be it outside hiking or chilling on the couch with Movies or Series. 
  
 <img src="https://user-images.githubusercontent.com/102149932/189333096-412951be-148e-464b-add4-ec13eca82805.jpg" width="75" height="100">
 <img src="https://user-images.githubusercontent.com/102149932/189338775-3645ce49-2ab0-4a49-8e54-3f4a5db93425.gif" width="58" height="100">
