@@ -1,4 +1,4 @@
-The application would assist in veganizing the typical dishes by offering healthier substitutes for typically dairy or even meat products. Idea still needs to be worked out and developed to become more concrete, the technology possibilities also need to be researched and defined. 
+The application would assist in veganizing the typical dishes by teaching about healthier substitutes for typically dairy or even meat products. Idea still needs to be worked out and developed to become more concrete, the technology possibilities also need to be researched and defined. 
 
 I started by creating a trello board with design thinking as a basis. It helped me plan my time and approach better. <kbd>[Manage & Control](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-manage--control)</kbd>
 ![image](https://user-images.githubusercontent.com/102149932/193028509-f631d0c5-ee14-4561-b4f3-1192d0d6f514.png)
