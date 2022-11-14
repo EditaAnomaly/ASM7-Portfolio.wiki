@@ -29,7 +29,7 @@ The group consists of 4 students. The goal is to recognize opportunities in reta
 ### [Individual project](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Individual-Project)
 Individual project is done alone and there were cases provided that we could choose from. I chose the "Cookbook, but not a cookbook..." case and would love to create an application for people that eat plant-based or want to try a plant-based diet but need help with it. In addition, there is a UX analysis that need to be carried out on an existing product using the well-know design models and frameworks.
 
-### [Workshops]()
+### [Workshops](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Workshops)
 The workshops are organized by the teachers on a bi-weekly basis. They are usually technical and encourages us to research and practice specific topics.
 
 # About Me
