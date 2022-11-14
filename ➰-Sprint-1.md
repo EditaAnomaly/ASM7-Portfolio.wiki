@@ -16,7 +16,7 @@ Therefore, the Smart Shopping Cart (Karel the Cart) was born. <kbd>[Advice](http
 ![IMG-20220912-WA0006](https://user-images.githubusercontent.com/102149932/190676855-e437233f-2aa7-4b79-9161-f9ae9fe67ca2.jpg)
 ![IMG-20220912-WA0004](https://user-images.githubusercontent.com/102149932/190677415-479d8a53-33fb-477c-82ba-c50ddffdf9b6.jpg) ![IMG20220912112510](https://user-images.githubusercontent.com/102149932/190677184-6b6582cd-f18f-4276-a2af-1cad3cc74bcd.jpg)
 
-We listed all potential features and put them into a second client pitch [presentation](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Presentations/Second%20client%20pitch.pptx). We received valuable feedback from this pitch as we were encouraged to make it more technically feasible and viable for the business. Thus, this will be the focus of the next sprint. <kbd>Professional skills</kbd>
+We listed all potential features and put them into a second client pitch [presentation](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Presentations/Second%20client%20pitch.pptx). We received valuable feedback from this pitch as we were encouraged to make it more technically feasible and viable for the business. Thus, this will be the focus of the next sprint. <kbd>[Professional skills](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-professional-skills)</kbd>
 
 ![image](https://user-images.githubusercontent.com/102149932/190678565-e77992ef-d1f1-4c06-a78e-be9b4fae07d8.png)
 
