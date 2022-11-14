@@ -38,7 +38,7 @@ I am a chronic overthinker that sparks up during collaboration and idea sharing.
 <img src="https://user-images.githubusercontent.com/102149932/189333096-412951be-148e-464b-add4-ec13eca82805.jpg" width="75" height="100">
 <img src="https://user-images.githubusercontent.com/102149932/189338775-3645ce49-2ab0-4a49-8e54-3f4a5db93425.gif" width="58" height="100">
 <img src="https://user-images.githubusercontent.com/102149932/189336919-a4121a77-f9de-47a0-89b2-849e76e276f6.jpg">
-<img src="https://user-images.githubusercontent.com/102149932/201700280-7ea4706c-bc4f-4125-8929-e4ddf8ae0f95.jpg" width"70" height="70">
+<img src="https://user-images.githubusercontent.com/102149932/201700280-7ea4706c-bc4f-4125-8929-e4ddf8ae0f95.jpg" width"90" height="70">
 <img src="https://user-images.githubusercontent.com/102149932/189337407-b38e3a46-d756-4ada-bffc-8ecefae67159.jpg">
 <img src="https://user-images.githubusercontent.com/102149932/189339674-ca5a3224-dcbb-4072-941b-7cf23c173e9f.jpg">
 <img src="https://user-images.githubusercontent.com/102149932/189338049-754da9a6-4b8b-4d6f-ab1a-d89bb7a2ab60.gif" width="133" height="100"> 
