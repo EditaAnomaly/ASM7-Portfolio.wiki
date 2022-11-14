@@ -5,6 +5,7 @@ I started by creating a trello board with design thinking as a basis. It helped 
 
 ### 🕵🏻‍♀️🌍 Research and Empathize Phase
 <kbd>[Analysis](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-analysis)</kbd> <kbd>[Advice](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#%EF%B8%8F-advice)</kbd> <kbd>[Manage & Control](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-manage--control)</kbd>
+
 First, I dove into any existing similar solutions or any vegan related apps, channels, blogs. I want to learn what technologies and solutions are already existing and why they are working (or why not). Also, I wanted to gather some ideas and inspiration from inspecting what is available. 
 My next step was to do some research into vegan challenges, to see if I can target my solution to be of better help to the target audience. I asked people from vegan groups/channels on social media about their transition, the reasons and challenges they faced in their early days. This offered a valuable insight from real people that enriched and strengthened the initial findings. 
 
@@ -12,6 +13,7 @@ The summary of my findings can be found in the repository for IP - [Research Sum
 
 ### 👩🏻‍🏫📝 Define Phase
 <kbd>[Advice](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#%EF%B8%8F-advice)</kbd>
+
 The findings gave me enough information to better define my target audience as people that just decided to transition to vegan diet, or are interested to try it temporarily (i.e., during Veganuary), whether it is for the planet, the animals, their health, their weight or all these reasons. In addition, learning about the challenges that me and other fellow vegans shared in the early days helped me focus my idea better. I chose to put my efforts in solving the learning how to cook vegan meals challenge. As once a person transitions they are re-learning the recipes they knew and made before to more plant based ones.
 
 Target Audience: Vegan Lifestyle Beginners 🥕
@@ -20,6 +22,7 @@ The Problem: Vegan lifestyle beginners are struggling to cook plant based meals 
 
 ### 👩🏻‍🎨💡 Ideate Phase
 <kbd>[Analysis](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-analysis)</kbd> <kbd>[Advice](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#%EF%B8%8F-advice)</kbd> <kbd>[Design](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-design)</kbd>
+
 For this phase I involved other people to help me bring in more ideas. My former partner in Smart Mobile (semester 4) and my current partner. Before ideation I explained the context, provided target audience and the problems discovered through research phase. Also, brought the main problem to light. 
 Ideation took about 30-45 min and we simply wrote out our ideas, which we later discussed in detail to make sure our thoughts are getting across. 
 
@@ -42,6 +45,7 @@ In the end I selected the Vegan Challenge App 🌱👽 as I could take the teach
 
 ### 👩🏻‍🔧✂️ Prototype Phase 
 <kbd>[Advice](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#%EF%B8%8F-advice)</kbd> <kbd>[Design](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-design)</kbd>
+
 Once I decided on the idea I want to implement, I started drawing sketches of what the solution may look like. 
 ![image](https://user-images.githubusercontent.com/102149932/201358796-4ac952ba-6eea-426e-b07f-46e5b6374c00.png)
 ![image](https://user-images.githubusercontent.com/102149932/201358807-66441da4-2f72-4870-b047-c56abb408f69.png)
@@ -52,5 +56,6 @@ Still work in progress...🏗️
 
 ### 👩🏻‍💻📱 Implement Phase 
 <kbd>[Realization](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-realization)</kbd>
+
 Time to start developing the core of the solution to create a POC that carries the idea across...
 to be continued...🚧
