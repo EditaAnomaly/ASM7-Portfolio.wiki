@@ -4,18 +4,23 @@ This semester is about designing and developing mobile applications. The aim is 
 ### Learning Outcomes
 The following skills should be developed during the course of this semester. The learning outcomes are added as <kbd>tags</kbd> in the other content pages to highlight the relevant actions.
  
-#### 🧪 **Analysis:** 
+#### 🧪 Analysis
 Ability to critically and methodically analyze a problem, opportunity or technology in a smart mobile context.
 
-🗨️ **Advice:** Based on relevant analysis, advising on suitable user interaction and technological design, improvement of designs, research and/or methodology.
+#### 🗨️ Advice 
+Based on relevant analysis, advising on suitable user interaction and technological design, improvement of designs, research and/or methodology.
 
-🎨 **Design:** Using a design process to create UX and technological designs and validating choices in a context which is complex and subject to change.
+#### 🎨 Design 
+Using a design process to create UX and technological designs and validating choices in a context which is complex and subject to change.
  
-🗿 **Realization:** Implementation, validation and deployment of an interactive and reliable smart mobile product, based on a relevant design.
+#### 🗿 Realization 
+Implementation, validation and deployment of an interactive and reliable smart mobile product, based on a relevant design.
  
-💼 **Manage & Control:** Continuously applying methodologies to manage a development process and assure its quality in direct communication with all stakeholders.
+#### 💼 Manage & Control 
+Continuously applying methodologies to manage a development process and assure its quality in direct communication with all stakeholders.
   
-🧑🏼‍💻 **Professional skills:** Demonstrating a professional attitude by personal Leadership, targeted interaction with stakeholders and ability to process feedback.
+#### 🧑🏼‍💻 Professional skills
+Demonstrating a professional attitude by personal Leadership, targeted interaction with stakeholders and ability to process feedback.
 
 # Contents
 ### [Group Project](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Group-Project)
