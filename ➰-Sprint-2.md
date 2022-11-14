@@ -1,18 +1,22 @@
-We began by taking the received feedback into account. It was most valuable as it pushed us to filter out the core of the smart cart and reshape it into something more realistic and manageable. 
+We began by taking the received feedback into account. It was most valuable as it pushed us to filter out the core of the smart cart and reshape it into something more realistic and manageable. <kbd>[Professional skills](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-professional-skills)</kbd>
+
 We were not sure where to begin, thus we decided to look back into our problem. We used **the Problem Tree** ([source](https://toolkits.dss.cloud/design/method-card/problem-tree-2/)) method from Design Method Toolkit. We have tried to identify the problems that we are aiming to solve to help us focus our concept better by targeting one issue or one problem as a core. 
 ![problem_definition](https://user-images.githubusercontent.com/102149932/193031124-6784615f-7e9b-42b9-a235-9281f1b6ced1.jpeg)
-This method helped us see that we are focusing on improved Personalization and Efficiency (Convenience) aspects of the shopping experience. 
+This method helped us see that we are focusing on improved Personalization and Efficiency (Convenience) aspects of the shopping experience. <kbd>[Analysis](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-analysis)</kbd>
 
 Next, We listed all the features of the Karel the smart cart and used **Design Thinking Venn Diagram** to map the features by being most Viable for business, Desirable for people and technically feasible. 
 ![Design thinking Venn Diagram](https://user-images.githubusercontent.com/102149932/193030817-02d4b59c-bdb5-4df0-a0d7-ab8fce5c3f05.jpg)
 Once this was done we picked out all the features from Experience Innovation (Processes, Functional and Emotional innovation too) and grouped them.
 ![After DT Venn diagram](https://user-images.githubusercontent.com/102149932/193030880-3fae5fbd-ecbf-4341-808d-c6c81073785c.jpg)
-We realized the experience innovation should be at the very core of our solution, the main value of it. It made us narrow down our target audience, which was also part of our feedback from the previous sprint demo.
+We realized the experience innovation should be at the very core of our solution, the main value of it. It made us narrow down our target audience, which was also part of our feedback from the previous sprint demo. <kbd>[Analysis](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-analysis)</kbd>
+<kbd>[Advice](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#%EF%B8%8F-advice)</kbd> <kbd>[Manage & Control](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-manage--control)</kbd>
 
 Next step was to redefine our target audience and to help achieve this we used the **Defining Target Audience** ([source](https://www.designkit.org/methods/define-your-audience)) method kit. We focused on people with dietary restrictions and mapped their **ecosystem ** to see where we can have most influence and which parties are connected or affected by the whole process. 
 ![Maping User Ecosystem](https://user-images.githubusercontent.com/102149932/193030484-0cdecb96-873c-40ad-b7c6-72e0989dc297.jpg)
-The ecosystem inspired us to walk around the campus and ask students and teachers that fit our target audience for their feedback and opinion. The results of the **interviews **can be found [here](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Research/Interviews.docx) in the repository.
+The ecosystem inspired us to walk around the campus and ask students and teachers that fit our target audience for their feedback and opinion. The results of the **interviews **can be found [here](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Research/Interviews.docx) in the repository. <kbd>[Analysis](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-analysis)</kbd>
+
 In addition, I have sought people's opinion in Vegan group channels on social media. Together with the interviews it proved to be very useful and even inspiring to us to continue in this direction. The application was mostly well received and people were eager to learn more about it or even try it out.
+<kbd>[Professional skills](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-professional-skills)</kbd>
 
 Using the inspiration gathered through the interviews and social media channels as well as our own open discussions (some team members also fit the target audience), we created **three personas** (Arjen below, [Lisa](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Empathize/Lisa%20intolerant%20socialite.png) and [Tim](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Empathize/Tim%20timid%20alergist.png)). 
 ![Arjen the Vegan](https://user-images.githubusercontent.com/102149932/194553573-5b289ce8-9466-476b-9c43-a7df8486a7da.png)
