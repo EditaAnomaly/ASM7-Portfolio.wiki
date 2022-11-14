@@ -1,15 +1,17 @@
 The application would assist in veganizing the typical dishes by offering healthier substitutes for typically dairy or even meat products. Idea still needs to be worked out and developed to become more concrete, the technology possibilities also need to be researched and defined. 
 
-I started by creating a trello board with design thinking as a basis. It helped me plan my time and approach better.
+I started by creating a trello board with design thinking as a basis. It helped me plan my time and approach better. <kbd>[Manage & Control](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-manage--control)</kbd>
 ![image](https://user-images.githubusercontent.com/102149932/193028509-f631d0c5-ee14-4561-b4f3-1192d0d6f514.png)
 
 ### 🕵🏻‍♀️🌍 Research and Empathize Phase
+<kbd>[Analysis](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-analysis)</kbd> <kbd>[Advice](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#%EF%B8%8F-advice)</kbd> <kbd>[Manage & Control](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-manage--control)</kbd>
 First, I dove into any existing similar solutions or any vegan related apps, channels, blogs. I want to learn what technologies and solutions are already existing and why they are working (or why not). Also, I wanted to gather some ideas and inspiration from inspecting what is available. 
 My next step was to do some research into vegan challenges, to see if I can target my solution to be of better help to the target audience. I asked people from vegan groups/channels on social media about their transition, the reasons and challenges they faced in their early days. This offered a valuable insight from real people that enriched and strengthened the initial findings. 
 
 The summary of my findings can be found in the repository for IP - [Research Summary](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Individual%20Project/IP%20app/Research%20summary.docx).
 
 ### 👩🏻‍🏫📝 Define Phase
+<kbd>[Advice](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#%EF%B8%8F-advice)</kbd>
 The findings gave me enough information to better define my target audience as people that just decided to transition to vegan diet, or are interested to try it temporarily (i.e., during Veganuary), whether it is for the planet, the animals, their health, their weight or all these reasons. In addition, learning about the challenges that me and other fellow vegans shared in the early days helped me focus my idea better. I chose to put my efforts in solving the learning how to cook vegan meals challenge. As once a person transitions they are re-learning the recipes they knew and made before to more plant based ones.
 
 Target Audience: Vegan Lifestyle Beginners 🥕
@@ -17,6 +19,7 @@ Target Audience: Vegan Lifestyle Beginners 🥕
 The Problem: Vegan lifestyle beginners are struggling to cook plant based meals that are tasty and nutritionally balanced 🍇
 
 ### 👩🏻‍🎨💡 Ideate Phase
+<kbd>[Analysis](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-analysis)</kbd> <kbd>[Advice](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#%EF%B8%8F-advice)</kbd> <kbd>[Design](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-design)</kbd>
 For this phase I involved other people to help me bring in more ideas. My former partner in Smart Mobile (semester 4) and my current partner. Before ideation I explained the context, provided target audience and the problems discovered through research phase. Also, brought the main problem to light. 
 Ideation took about 30-45 min and we simply wrote out our ideas, which we later discussed in detail to make sure our thoughts are getting across. 
 
@@ -35,17 +38,19 @@ This application would require users to copy in a recipe they would like, and th
 
 I presented my idea to my peers and it was well received, the [presentation](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Individual%20Project/IP%20app/Presentation01.pptx) is in the repository.
 
-In the end I selected the Vegan Challenge App 🌱👽 as I could take the teachers feedback into account (basing it on a famous person and encouraging users to stay with the diet). It was well received by my peers and also is my favorite idea, as I strongly believe that people need to put individual effort during their transition if there is any hope they will do it well.
+In the end I selected the Vegan Challenge App 🌱👽 as I could take the teachers feedback into account (basing it on a famous person and encouraging users to stay with the diet). It was well received by my peers and also is my favorite idea, as I strongly believe that people need to put individual effort during their transition if there is any hope they will do it well. <kbd>[Professional skills](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-professional-skills)</kbd>
 
 ### 👩🏻‍🔧✂️ Prototype Phase 
+<kbd>[Advice](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#%EF%B8%8F-advice)</kbd> <kbd>[Design](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-design)</kbd>
 Once I decided on the idea I want to implement, I started drawing sketches of what the solution may look like. 
 ![image](https://user-images.githubusercontent.com/102149932/201358796-4ac952ba-6eea-426e-b07f-46e5b6374c00.png)
 ![image](https://user-images.githubusercontent.com/102149932/201358807-66441da4-2f72-4870-b047-c56abb408f69.png)
 
-Next, I started on the [digital prototype](https://www.figma.com/proto/I2S52oMH4SnkzM1zpdOBGd/Untitled?node-id=3%3A63&scaling=scale-down&page-id=0%3A1&starting-point-node-id=3%3A63&show-proto-sidebar=1) as it would enable me to present my idea better to others and receive useful feedback. 
+Next, I started on the [digital prototype](https://www.figma.com/proto/I2S52oMH4SnkzM1zpdOBGd/Untitled?node-id=3%3A63&scaling=scale-down&page-id=0%3A1&starting-point-node-id=3%3A63&show-proto-sidebar=1) as it would enable me to present my idea better to others and receive useful feedback.
 
 Still work in progress...🏗️
 
 ### 👩🏻‍💻📱 Implement Phase 
+<kbd>[Realization](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-realization)</kbd>
 Time to start developing the core of the solution to create a POC that carries the idea across...
 to be continued...🚧
