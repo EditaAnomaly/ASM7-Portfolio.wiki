@@ -21,7 +21,7 @@ Target Audience: Vegan Lifestyle Beginners 🥕
 The Problem: Vegan lifestyle beginners are struggling to cook plant based meals that are tasty and nutritionally balanced 🍇
 
 ### 👩🏻‍🎨💡 Ideate Phase
-<kbd>[Analysis](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-analysis)</kbd> <kbd>[Advice](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#%EF%B8%8F-advice)</kbd> <kbd>[Design](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-design)</kbd>
+<kbd>[Analysis](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-analysis)</kbd> <kbd>[Advice](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#%EF%B8%8F-advice)</kbd> <kbd>[Design](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-design)</kbd> <kbd>[Professional skills](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-professional-skills)</kbd>
 
 For this phase I involved other people to help me bring in more ideas. My former partner in Smart Mobile (semester 4) and my current partner. Before ideation I explained the context, provided target audience and the problems discovered through research phase. Also, brought the main problem to light. 
 Ideation took about 30-45 min and we simply wrote out our ideas, which we later discussed in detail to make sure our thoughts are getting across. 
@@ -41,7 +41,7 @@ This application would require users to copy in a recipe they would like, and th
 
 I presented my idea to my peers and it was well received, the [presentation](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Individual%20Project/IP%20app/Presentation01.pptx) is in the repository.
 
-In the end I selected the Vegan Challenge App 🌱👽 as I could take the teachers feedback into account (basing it on a famous person and encouraging users to stay with the diet). It was well received by my peers and also is my favorite idea, as I strongly believe that people need to put individual effort during their transition if there is any hope they will do it well. <kbd>[Professional skills](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-professional-skills)</kbd>
+In the end I selected the Vegan Challenge App 🌱👽 as I could take the teachers feedback into account (basing it on a famous person and encouraging users to stay with the diet). It was well received by my peers and also is my favorite idea, as I strongly believe that people need to put individual effort during their transition if there is any hope they will do it well.
 
 ### 👩🏻‍🔧✂️ Prototype Phase 
 <kbd>[Advice](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#%EF%B8%8F-advice)</kbd> <kbd>[Design](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-design)</kbd>
