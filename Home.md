@@ -5,6 +5,7 @@ This semester is about designing and developing mobile applications. The aim is 
 The following skills should be developed during the course of this semester.
  
 🧪 **Analysis:** Ability to critically and methodically analyze a problem, opportunity or technology in a smart mobile context.
+<kbd>test</kbd>
 
 🗨️ **Advice:** Based on relevant analysis, advising on suitable user interaction and technological design, improvement of designs, research and/or methodology.
 
