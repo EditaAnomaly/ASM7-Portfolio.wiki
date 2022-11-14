@@ -1,3 +1,5 @@
+<kbd>[Analysis](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-analysis)</kbd>
+<kbd>[Advice](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#%EF%B8%8F-advice)</kbd>
 
 ![image](https://user-images.githubusercontent.com/102149932/197959639-1c893cd4-aa87-432e-87c5-a6c3ffc378b0.png)
 
