@@ -4,4 +4,4 @@ I focused on the entertaining and fun shopping experience aspiration of Jumbo ph
 
 
 All the ideas were discussed and demoed among the team, we shared feedback and helped each other. Then, we made a pitch [presentation](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Presentations/First%20Pitch.pptx) for our first meeting with the client. 
-Ideas were well received but it was clear to us that we need more research and more ideation to find the best fit for clients needs. <kbd>[Professional skills](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#:~:text=%F0%9F%A7%91%F0%9F%8F%BC%E2%80%8D%F0%9F%92%BB-,Professional%20skills,-%3A%20Demonstrating%20a)</kbd>
+Ideas were well received but it was clear to us that we need more research and more ideation to find the best fit for clients needs. <kbd>[Professional skills](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-professional-skills)</kbd>
