@@ -8,3 +8,4 @@
 * [Individual Project](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Individual-Project)
   * ["Cookbook, but not a cookbook..."](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/%22Cookbook,-but-not-a-cookbook...%22)
   * [UX analysis of EnBW mobility➕ app](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/UX-Analysis-of-the-EnBW-mobility--App)
+* [Workshops](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Workshops)
