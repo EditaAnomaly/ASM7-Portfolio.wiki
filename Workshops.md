@@ -2,17 +2,21 @@ The workshop takes place in the morning, during afternoon we work individually o
 
 ### 1. 24 Ways to Communicate with Another Phone
 <kbd>[Analysis](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-analysis)</kbd> <kbd>[Advice](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#%EF%B8%8F-advice)</kbd> <kbd>[Design](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-design)</kbd> <kbd>[Realization](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-realization)</kbd> <kbd>[Manage & Control](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-manage--control)</kbd> <kbd>[Professional skills](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-professional-skills)</kbd>
+
 This was an interactive workshop that involved the students into a creative ideation process after which we build a quick prototype (in groups) for one of the ideas. In addition, we looked into Vuzix smart glasses and tried to develop something for it. The technical and paper prototypes can be found [here](https://github.com/EditaAnomaly/ASM7-Portfolio/tree/main/Workshops/1.SmartCommunication).
 
 ### 2. Augmented Reality
 <kbd>[Analysis](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-analysis)</kbd> <kbd>[Realization](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-realization)</kbd> <kbd>[Professional skills](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-professional-skills)</kbd>
+
 The workshop was quite fascinating and we also managed to try out the AR individually. I build a simple AR Ducky app using Kotlin in Android Studio.
 The code for AR practice and the Ducky app can be found [here](https://github.com/EditaAnomaly/ASM7-Portfolio/tree/main/Workshops/2.AR).
 
 ### 3. Machine Learning
 <kbd>[Analysis](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-analysis)</kbd> <kbd>[Realization](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-realization)</kbd> <kbd>[Professional skills](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-professional-skills)</kbd>
+
 During this workshop we received the example on how to train specific models. I managed to replicate an application that recognizes some plants from images. The user inputs the plant image and receives its scientific name (which upon click opens google to help verify quickly). The plant identifier application app code can be found [here](https://github.com/EditaAnomaly/ASM7-Portfolio/tree/main/Workshops/3.MachineLearning).
 
 ### 4. Reactive Soundscape
 <kbd>[Analysis](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-analysis)</kbd> <kbd>[Design](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-design)</kbd> <kbd>[Realization](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-realization)</kbd> <kbd>[Professional skills](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-professional-skills)</kbd>
-In this workshop we discussed various hardware sensors that are available in mobile devices. Later I build a small application that generates rain sounds upon shaking the device (accelerometer) and thunder sounds when placing ones hand in front of the device (proximity sensor). The "Thunderer" app code can be found [here](https://github.com/EditaAnomaly/ASM7-Portfolio/tree/main/Workshops/4.Harware%20Sensors)
+
+In this workshop we discussed various hardware sensors that are available in mobile devices. Later I build a small application that generates rain sounds upon shaking the device (accelerometer) and thunder sounds when placing ones hand in front of the device (proximity sensor). The "Thunderer" app code can be found [here](https://github.com/EditaAnomaly/ASM7-Portfolio/tree/main/Workshops/4.Harware%20Sensors).
