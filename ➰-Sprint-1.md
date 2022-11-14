@@ -11,7 +11,8 @@ Ultimately, we felt stuck with the same ideas and decided that we need to push t
 ![dark_side](https://user-images.githubusercontent.com/102149932/190632178-6e77e2ad-b51b-419b-9002-5e4921f4a289.jpeg)Then, we reviewed the ideas one by one and tried to think of counter-solutions. It gave us a lot of interesting ideas, helped to come out of our shells and overall was well received by the team. <kbd>[Analysis](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-analysis)</kbd> <kbd>[Design](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-design)</kbd> <kbd>[Manage & Control](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-manage--control)</kbd>
 
 It was becoming clear that our ideas are bundling over similar concepts, when we tried bundling them together we saw a pattern. Most of them were revolving around improving or building upon a shopping cart. Thus, we decided to develop it further and see where it gets us, we used Idea Drawing ([source](https://www.designkit.org/methods/get-visual)). Sketching illustrated the idea rapidly and helped in explaining how we see the idea to each other. It made us realized the differences and similarities of the same idea in our heads and thus, was vital in improving the concept.
-Therefore, the Smart Shopping Cart (Karel the Cart) was born. 
+Therefore, the Smart Shopping Cart (Karel the Cart) was born. <kbd>[Advice](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#%EF%B8%8F-advice)</kbd>
+<kbd>[Design](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-design)</kbd>
 ![IMG-20220912-WA0006](https://user-images.githubusercontent.com/102149932/190676855-e437233f-2aa7-4b79-9161-f9ae9fe67ca2.jpg)
 ![IMG-20220912-WA0004](https://user-images.githubusercontent.com/102149932/190677415-479d8a53-33fb-477c-82ba-c50ddffdf9b6.jpg) ![IMG20220912112510](https://user-images.githubusercontent.com/102149932/190677184-6b6582cd-f18f-4276-a2af-1cad3cc74bcd.jpg)
 
