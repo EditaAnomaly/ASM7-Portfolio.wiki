@@ -10,8 +10,16 @@ The [document](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20
 
 Finally, our idea theoretically would include store navigation that we do not plan on implementing this semester and the other team (working on AR navigation) had product scanning in their idea that they also did not plan on implementing in this assignment. Clearly our solutions could overlap.
 The client and teachers suggested we could merge our projects at this point and collaborate for the remainder of the semester. Thus, the teams met a couple of times to discuss the possibilities of merging our concepts into one solution. The biggest challenge was the use of different technologies (flutter vs native iOS) and designs. Several lengthy meeting and many whiteboard drawing later we came to an agreement. 
-![IMG20221115140533](https://user-images.githubusercontent.com/102149932/203931713-4dea9bb7-0054-4203-83d9-caded6c299ab.jpg)
+![IMG20221115140533](https://user-images.githubusercontent.com/102149932/203931877-b2a7164e-e548-4712-84d8-6d1cf1ea91d6.jpg)
 
+We made a logical integration of both projects where 
+![image](https://user-images.githubusercontent.com/102149932/203932021-4a6cf830-acbf-4134-981a-bea05f27e10f.png)
+
+Sprint 4 Retrospective with both teams:
+![Sprint 4 retro](https://user-images.githubusercontent.com/102149932/203932438-d719176e-a2d6-4e7e-b581-3be6b81d5e22.jpeg)
+
+Peer Review:
+![image](https://user-images.githubusercontent.com/102149932/203932753-820e17fe-c477-4165-a583-2132a3de0933.png)
 
 
 To be continued... 🏗️
