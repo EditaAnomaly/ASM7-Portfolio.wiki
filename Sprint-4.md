@@ -8,5 +8,6 @@ The first thing we made was an update to our Moscow Table. It consists of [user 
 Next we got back to our research document as we still left some parts unfilled last time. I personally looked into the EU laws regrading food labeling and allergen information for food related businesses. This was also in the feedback from client in the previous sprint. I learnt that EU laws strictly regulate what information need to be displayed on the label as well as provide a list of 14 allergens that must be highlighted in product labels. 
 The [document](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Define/Allergen%20list.docx) with key finding is in the repository Define section. In addition, the document includes examples of other potential allergens not covered by EU law and Client's API. <kbd>[Analysis](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-analysis)</kbd> <kbd>[Advice](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#%EF%B8%8F-advice)</kbd>
 
+Finally, due to the fact that our idea theoretically would include store navigation that we do not plan on implementing this semester.  
 To be continued... 🏗️
 To be done in next sprint : UX Pyramid ([source](https://syndicode.com/blog/the-ux-design-pyramid-with-the-user-needs/))
