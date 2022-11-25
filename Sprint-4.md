@@ -12,7 +12,8 @@ Finally, our idea theoretically would include store navigation that we do not pl
 The client and teachers suggested we could merge our projects at this point and collaborate for the remainder of the semester. Thus, the teams met a couple of times to discuss the possibilities of merging our concepts into one solution. The biggest challenge was the use of different technologies (flutter vs native iOS) and designs. Several lengthy meeting and many whiteboard drawing later we came to an agreement. 
 ![IMG20221115140533](https://user-images.githubusercontent.com/102149932/203931877-b2a7164e-e548-4712-84d8-6d1cf1ea91d6.jpg)
 
-We made a logical integration of both projects where 
+We made a logical integration of both projects where one flutter application would offer online shopping but IN-STORE, with personalized allergen information and AR navigation. It would accommodate two flows, one with shopping list and one without. In addition, the coordinates for category location would be provided by the other teams application in native iOS. 
+After careful consideration we even combined the designs to fulfill the expectations. 
 ![image](https://user-images.githubusercontent.com/102149932/203932021-4a6cf830-acbf-4134-981a-bea05f27e10f.png)
 
 Sprint 4 Retrospective with both teams:
