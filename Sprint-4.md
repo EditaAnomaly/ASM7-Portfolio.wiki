@@ -16,6 +16,15 @@ We made a logical integration of both projects where one flutter application wou
 After careful consideration we even combined the designs to fulfill the expectations. 
 ![image](https://user-images.githubusercontent.com/102149932/203932021-4a6cf830-acbf-4134-981a-bea05f27e10f.png)
 
+From this two things needed investigation: 
+* AR integration into flutter application that my team was working on
+* Barcode scanner integration into AR for which the other team already had a prototype
+
+Thus, both teams investigated the possibilities, tested the solutions with new ideas and presented the new plan to the client in the Sprint Demo meeting.
+The new solution was well received, we gave it a name and received some good insights into design (to make it more Jumbo style).
+![image](https://user-images.githubusercontent.com/102149932/203934491-2365917f-14df-4bce-98bd-3bf09b0604f7.png)
+
+After the [presentation]() the Retrospective and Peer Review we concluded the sprint.
 Sprint 4 Retrospective with both teams:
 ![Sprint 4 retro](https://user-images.githubusercontent.com/102149932/203932438-d719176e-a2d6-4e7e-b581-3be6b81d5e22.jpeg)
 
