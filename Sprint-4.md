@@ -24,7 +24,8 @@ Thus, both teams investigated the possibilities, tested the solutions with new i
 The new solution was well received, we gave it a name and received some good insights into design (to make it more Jumbo style).
 ![image](https://user-images.githubusercontent.com/102149932/203934491-2365917f-14df-4bce-98bd-3bf09b0604f7.png)
 
-After the [presentation]() the Retrospective and Peer Review we concluded the sprint.
+After the [presentation](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Presentations/Sprint%204%20demo.pptx) the Retrospective and Peer Review we concluded the sprint.
+
 Sprint 4 Retrospective with both teams:
 ![Sprint 4 retro](https://user-images.githubusercontent.com/102149932/203932438-d719176e-a2d6-4e7e-b581-3be6b81d5e22.jpeg)
 
