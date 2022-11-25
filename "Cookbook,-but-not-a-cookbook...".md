@@ -52,10 +52,16 @@ Once I decided on the idea I want to implement, I started drawing sketches of wh
 
 Next, I started on the [digital prototype](https://www.figma.com/proto/I2S52oMH4SnkzM1zpdOBGd/Untitled?node-id=3%3A63&scaling=scale-down&page-id=0%3A1&starting-point-node-id=3%3A63&show-proto-sidebar=1) as it would enable me to present my idea better to others and receive useful feedback.
 
-Still work in progress...🏗️
+I used the prototype to present the idea to other teachers and peers and received the following suggestions: 
+- Focus only on Yoda for now and consider adding a final finish or goal to reach,
+- Perhaps rewatch the movies so I could better reflect on the journey of a young padawan to becoming a "Master Vegi",
+- Potentially add a villain "the dark side" could be the urges or cravings that come up and the user must resist those
+
+These were very useful, I especially liked the dark side suggestion, however, times is ticking and I moved on to implement at least an MVP, perhaps it will help me come up how to add the goal and the dark side along the way. 
 
 ### 👩🏻‍💻📱 Implement Phase 
 <kbd>[Realization](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-realization)</kbd>
 
-Time to start developing the core of the solution to create a POC that carries the idea across...
+I began the implementation from the challenge page as it is the core of my idea. The first challenge was implementing the camera use to save the image.
+The application progress can be found in the repository under Individual Project section.
 to be continued...🚧
