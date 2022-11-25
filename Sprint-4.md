@@ -32,6 +32,3 @@ Sprint 4 Retrospective with both teams:
 Peer Review:
 ![image](https://user-images.githubusercontent.com/102149932/203932753-820e17fe-c477-4165-a583-2132a3de0933.png)
 
-
-To be continued... 🏗️
-To be done in next sprint : UX Pyramid ([source](https://syndicode.com/blog/the-ux-design-pyramid-with-the-user-needs/))
