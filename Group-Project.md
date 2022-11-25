@@ -14,4 +14,8 @@ How Karel turned into an application for people with dietary restrictions.
 Design and technology development on the application for people with dietary restrictions.
 
 ## [➰ Sprint 4](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Sprint-4)
-to be continued...🏗️
+Karel is Back! The merger between two teams. 
+
+## [➰ Sprint 5](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Sprint-5)
+Developing, developing, developing... Bringing the shared solution to life!
+...to be continued...🏗️
