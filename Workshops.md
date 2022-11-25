@@ -20,3 +20,6 @@ During this workshop we received the example on how to train specific models. I 
 <kbd>[Analysis](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-analysis)</kbd> <kbd>[Design](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-design)</kbd> <kbd>[Realization](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-realization)</kbd> <kbd>[Professional skills](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-professional-skills)</kbd>
 
 In this workshop we discussed various hardware sensors that are available in mobile devices. Later I build a small application that generates rain sounds upon shaking the device (accelerometer) and thunder sounds when placing ones hand in front of the device (proximity sensor). The "Thunderer" app code can be found [here](https://github.com/EditaAnomaly/ASM7-Portfolio/tree/main/Workshops/4.Harware%20Sensors).
+
+### 5. Voice 
+<kbd>[Analysis](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-analysis)</kbd> <kbd>[Advice](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#%EF%B8%8F-advice)</kbd> <kbd>[Realization](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-realization)</kbd>
