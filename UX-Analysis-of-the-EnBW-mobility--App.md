@@ -49,9 +49,48 @@ The way user interacts with the application is quite intuitive. The gestures are
 ## 7 Factors Describing User Experience
 The table bellow has been made analyzing the ENWB mobility+ mobile android application, it consists of both positive and negative features per each factor.
 
-![image](https://user-images.githubusercontent.com/102149932/197977888-f11d48f1-9a93-44e0-b0a3-b04b2cc8f2ea.png)
+![image](https://user-images.githubusercontent.com/102149932/205925527-b9d0a08a-0492-4055-8fab-eafe43e537f0.png)
+
 
 ## Don Norman's Principles of Interaction Design
-![image](https://user-images.githubusercontent.com/102149932/200393497-ddfc3e37-7b5a-463e-be1a-4469ae94a05d.png)
+![image](https://user-images.githubusercontent.com/102149932/205925674-48f72dfb-ae40-4daf-938d-778779b5065c.png)
 
-To be continued...🏗️
+## Dieter Rams 10 Principles of “Good Design”
+Developed by a German industrial designer that worked with Braun’s consumer products. Dieter questioned his own designs and developed the 10 principles or commandments of good design that are still relevant today.
+
+### 1. Good design is innovative.
+The purpose of the app is rather innovative as electric vehicles are growing in popularity in the recent years. The fact that they become more affordable and accessible makes them even more popular. Application design itself is neat but not too innovative, AutoCharge is the most innovative feature in comparison to other similar application. In addition, they keep updating features to stay relevant and up to date based on user feedback.
+ 
+### 2. Good design makes a product useful.
+The application is the most convenient I have tried so far. It does what you would expect in a clear and user-friendly way. It is most useful due to Google maps integration, massive coverage, wide charging station range and details. Due to its convenience, it slowly replaced all other applications that we also used.
+
+### 3. Good design is aesthetic.
+Light mode (appearance) is slightly more aesthetic, however, as with most applications I prefer the dark mode, it loses a bit of the sleek appeal, though it does the same without irritating my eyes. The dark blue menu reminds me of a car screen dashboard, which is probably intentional and fitting the purpose of the mobility+ app.
+
+### 4. Good design makes a product understandable.
+The app is relatively clear to use for its main intended purpose. As a user can locate charging stations even without being logged in. Logging in is rather quick (up to 5 min) and I have seen many new users simply pair their credit cards upon arriving to the charging station. There are multiple ways to pay for charging and the information is clearly provided on the station as well as the application itself. 
+
+### 5. Good design is unobtrusive.
+The application is rather clear, and all the features are easy to find. The user is not bombarded with it upon opening. The first view is what the app is mostly used for – map with charging stations nearby. There are no annoying pop ups or notifications, the user can find all the information needed with a few clicks, which is perfect for using ‘on the road’. 
+
+### 6. Good design is honest.
+The charging station information is updated regularly, and user can see the last updated time under each station. The user can also see who the station provider is as it can often be the case that the quality and ease of use or even speed can be judged by the provider. Another example of honesty is the charging history, that provides detailed information on past charges with time, location, duration, price etc.
+
+### 7. Good design is long-lasting.
+The application is rather simple and classic looking, thus will never seem outdated. Not to mention the content that is future oriented (EVs).
+
+### 8. Good design is thorough down to the last detail.
+The design is consistent and includes all that a user may need. The users can also leave feedback, that developers do take into account to include requested features in the app. That shows care and respect to the users and their opinion.
+
+### 9. Good design is environmentally friendly.
+The application serves EV vehicle user needs. Driving electric is one of the most sustainable transportation options (right after: walking, cycling public trains or electric busses). The application is also intended on encouraging the transition from fossil to EVs via the simulation option. 
+It is also worth mentioning that Germany is the world's third country by installed total wind power capacity (64 GW in 2021) and second for offshore wind (over 7 GW). Germany has been called "the world's first major renewable energy economy”. Nearly half of Germany’s electricity is from renewable sources. A lot of relevant information can be found right in the app under the News section.
+
+### 10. Good design is as little design as possible.
+The application can seem like a lot, however it does a lot too. From this perspective I still notice the effort of keeping it minimal and tidy. 
+![image](https://user-images.githubusercontent.com/102149932/205926362-e1399188-88c6-48a8-a885-a5dd899b5138.png)
+
+Conclusion
+The success of a product depends on more than functionality and usability alone. Products which are accessible, credible and appealing are much more likely to succeed in the marketplace. ANWB mobility+ has some strong points for each of the factors, though there are areas for improvement too, such as limited accessibility or minimalism.
+
+
