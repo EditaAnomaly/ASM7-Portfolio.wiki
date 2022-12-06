@@ -63,7 +63,7 @@ These were very useful, I especially liked the dark side suggestion, however, ti
 <kbd>[Realization](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-realization)</kbd>
 
 I began the implementation from the challenge page as it is the core of my idea. The first challenge was implementing the camera use to save the image.
-Next I added a database to store the saved images for each challenge. It was quite complex to figure out how to connect the images with correct challenges and correct gems. For this Proof of Concept I used app preferences setting to save the number of the challenge/gem/image to keep them all connected.
+Next I added a database to store the saved images for each challenge. It was quite complex to figure out how to connect the images with correct challenges and correct gems. For this Proof of Concept I used app preferences setting to save the number of the challenge/gem/image to keep them all connected. Next step is to create a gem chest.
 The application progress can be found in the repository under Individual Project section.
 
 to be continued...🚧
