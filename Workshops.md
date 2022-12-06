@@ -26,7 +26,9 @@ In this workshop we discussed various hardware sensors that are available in mob
 
 During this workshop we briefly discussed the use of biometrics, face and voice recognition as well as animations in app development. The focus of the workshop was on voice recognition and we were challenged to create a small prototype application that would use voice commands. My personal task was to integrate Google Assistant into an application. I did not manage to implement during the time given, but I learnt a great deal. The integration is only possible once the app is deployed on google console. It is along process with multiple steps. However, it is entirely possible to enable Google Assistant to access your application and perform set actions with it (using shortcuts.xml we can set actions). My attempt at the assignment can be located [here](https://github.com/EditaAnomaly/ASM7-Portfolio/tree/main/Workshops/4.HarwareSensors).  
 
-### 6. Discoverable Design
+### 6. Discoverable Design 
+<kbd>[Analysis](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-analysis)</kbd> <kbd>[Advice](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#%EF%B8%8F-advice)</kbd> <kbd>[Design](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-design)</kbd>
+
 In this quick workshop we discussed the discoverable deign and had an opportunity to design an application in under 20min. 
 Below is the sketch I made, after more detailed discussion about best design practices and reviewing each others work, I added some improvements. 
 ![image](https://user-images.githubusercontent.com/102149932/205927951-87d37239-e07c-4499-9cd5-509e168e9cd2.png)
