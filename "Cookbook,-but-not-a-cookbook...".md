@@ -69,7 +69,7 @@ The application progress can be found in the repository under Individual Project
 
 ### 👩🏻‍🚀🚀 Deployment Phase 
 To have some sort of deployment in time for the sprint end, I had to start early and deploy an unfinished app as it takes long time for Google to verify the app in each step. 
-First, it took a long time to complete the developer account to be able to add an application (They require a lot of personal data). Second step was filling in all app data such as contents, screenshots, target audience, privacy policy, app security, data usage, payment details etc. All these need to be validated and approved by Google Console. I was eventually able to deploy the application for closed testing (as it is still incomplete). The deployment to production should be easier and hopefully faster, as to only reach this stage took me almost 3 weeks. 
+First, it took a long time to complete the developer account to be able to add an application (a lot of personal data was required). Second step was filling in all app data such as contents, screenshots, target audience, privacy policy, app security, data usage, payment details etc. All these need to be validated and approved by Google Console. I was eventually able to deploy the application for closed testing (as it is still incomplete). The deployment to production should be easier and hopefully faster, as only to reach this stage took me almost 3 weeks. 
 ![image](https://user-images.githubusercontent.com/102149932/207100578-96033c78-e4b1-4b51-8eea-ff1a44fe6a58.png)
 
 to be continued...🚧
