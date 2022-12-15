@@ -92,7 +92,10 @@ It is also worth mentioning that Germany is the world's third country by install
 The application can seem like a lot, however it does a lot too. From this perspective I still notice the effort of keeping it minimal and tidy. 
 ![image](https://user-images.githubusercontent.com/102149932/205926362-e1399188-88c6-48a8-a885-a5dd899b5138.png)
 
-Conclusion
-The success of a product depends on more than functionality and usability alone. Products which are accessible, credible and appealing are much more likely to succeed in the marketplace. ANWB mobility+ has some strong points for each of the factors, though there are areas for improvement too, such as limited accessibility or minimalism.
+## Conclusion
+The success of a product depends on more than functionality and usability alone. Products which are accessible, credible and appealing are much more likely to succeed in the marketplace. ANWB mobility+ has some strong points for each of the factors, though there are areas for improvement too, such as limited accessibility or minimalism. 
+From my personal point of few, this exercise made me question several existing features or design decision. For starters, I question the euro icon in the documents view as it sneakily looks like a button, even though it only marks the currency of the charge. Next, I would remove or hide certain options from the filter as the application already knows the type of vehicle of a logged in user. Meaning that it also knows the type of chargers that the user can use (i.e., Type 2, CCS, Chademo etc.), thus why not remove the unsuitable ones from the filter options. Lastly, the recent change in design colors (moving from yellow to blue highlight) is not so appealing for the dark mode. Perhaps it would have been better to leave the yellow on, or at least offer an option for the user to change it in the settings.
+Overall, I still very much like the application and would definitely recommend it to my friends or colleagues.
+
 
 
