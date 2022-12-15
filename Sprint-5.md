@@ -7,7 +7,8 @@ My personal development input this sprint was the payment page mock up, sound / 
 
 Lastly, we worked on application deployment to Google Play Store and Apple App Store. For now we have only deployed for closed testing on Play Store: 
 
-![mobile app](https://user-images.githubusercontent.com/102149932/207864598-debdcb50-513d-4a5a-b61d-72157d5ff923.png)![jumbo app](https://user-images.githubusercontent.com/102149932/207864616-58183574-0d46-4792-9b3f-b1e8dd96d658.png)
+![mobile app](https://user-images.githubusercontent.com/102149932/207864935-7983d4e2-5e05-425f-8ed7-ecf3901489d5.png)![jumbo app](https://user-images.githubusercontent.com/102149932/207864959-a96657aa-6670-42ad-b572-de11730c4a75.png)
+
 
 
 
