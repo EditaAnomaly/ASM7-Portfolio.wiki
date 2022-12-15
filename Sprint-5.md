@@ -10,7 +10,7 @@ Lastly, we worked on application deployment to [Google Play Store](https://play.
 ![image](https://user-images.githubusercontent.com/102149932/207866338-f577262d-3351-48a3-ba97-9110d901e537.png)
 
 As usual we have closed our sprint with the demo to our client where we presented the progress made in the last 3 weeks and demoed the application.
-The presentation can be located [here]().
+The presentation can be located [here](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Presentations/Sprint%205%20Demo.pptx).
 
 After the demo, we had a small Sprint Retrospective and filled in Peer Reviews in Canvas. 
 ![image](https://user-images.githubusercontent.com/102149932/207851476-0ab4677a-baf7-469e-bed3-33e964918a95.png)
