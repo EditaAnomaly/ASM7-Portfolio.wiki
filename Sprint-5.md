@@ -9,8 +9,8 @@ Lastly, we worked on application deployment to [Google Play Store](https://play.
 
 ![image](https://user-images.githubusercontent.com/102149932/207866338-f577262d-3351-48a3-ba97-9110d901e537.png)
 
-As usual we have closed our sprint with the demo to our client where we presented the progress made in the last 3 weeks and demoed the application.<kbd>[Professional skills](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-professional-skills)</kbd>
-The presentation can be located [here](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Presentations/Sprint%205%20Demo.pptx).
+As usual we have closed our sprint with the demo to our client where we presented the progress made in the last 3 weeks and demoed the application.
+The presentation can be located [here](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Presentations/Sprint%205%20Demo.pptx).<kbd>[Professional skills](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-professional-skills)</kbd>
 
 After the demo, we had a small Sprint Retrospective and filled in Peer Reviews in Canvas. <kbd>[Manage & Control](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-manage--control)</kbd> <kbd>[Professional skills](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-professional-skills)</kbd>
 
