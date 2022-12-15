@@ -15,6 +15,3 @@ The presentation can be located [here](https://github.com/EditaAnomaly/ASM7-Port
 After the demo, we had a small Sprint Retrospective and filled in Peer Reviews in Canvas. 
 ![image](https://user-images.githubusercontent.com/102149932/207851476-0ab4677a-baf7-469e-bed3-33e964918a95.png)
 ![image](https://user-images.githubusercontent.com/102149932/207877349-128061d5-9d41-4d45-ab28-ea6fd5b71dfc.png)
-
-
-To be continued... 🏗️
