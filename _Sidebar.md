@@ -6,6 +6,7 @@
   * [➰ Sprint 3](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/%E2%9E%B0-Sprint-3)
   * [➰ Sprint 4](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Sprint-4)
   * [➰ Sprint 5](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Sprint-5)
+  * [➰ Sprint 6](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Sprint-6-(Final))
 * [Individual Project](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Individual-Project)
   * ["Cookbook, but not a cookbook..."](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/%22Cookbook,-but-not-a-cookbook...%22)
   * [UX analysis of EnBW mobility➕ app](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/UX-Analysis-of-the-EnBW-mobility--App)
