@@ -5,7 +5,7 @@ Regarding the application implementation, my team has made a lot of progress. We
 
 My personal development input this sprint was the payment page mock up, sound / vibration feedback and settings implementation. For the non technical input, I made the UX Pyramid ([source](https://syndicode.com/blog/the-ux-design-pyramid-with-the-user-needs/)) analysis and filled in several research questions from the Research Document. In addition, I tested the application on my friends and family that meet target audience criteria (has dietary preferences) and received a very positive responses. 
 
-Lastly, we worked on application deployment to Google Play Store and Apple App Store. For now we have only deployed for closed testing on Play Store: 
+Lastly, we worked on application deployment to [Google Play Store](https://play.google.com/store/apps/details?id=com.jumbo.barcode_prototype) and Apple App Store. For now we have only deployed for closed testing on Play Store: 
 
 ![image](https://user-images.githubusercontent.com/102149932/207866338-f577262d-3351-48a3-ba97-9110d901e537.png)
 
