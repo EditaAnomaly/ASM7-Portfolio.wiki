@@ -1,9 +1,9 @@
-During this sprint we were more involved with another team in our daily activities (stand ups and stand downs). We tried to keep each other more up to date to what we were doing. We started with merging our MOSCOW prioritization tables into one for both teams. This way, we could keep track of our shared progress better. 
+During this sprint we were more involved with another team in our daily activities (stand ups and stand downs). We tried to keep each other more up to date to what we were doing. We started with merging our MOSCOW prioritization tables into one for both teams. This way, we could keep track of our shared progress better. The green and yellow text in the first two columns below indicate different team goals. 
 ![image](https://user-images.githubusercontent.com/102149932/207860820-396d9edc-250b-4341-b252-6b4dbcc9c450.png)
 
 Regarding the application implementation, my team has made a lot of progress. We have finished the the empty basket feature, added slider, improved AR navigation, created payment page and added the sounds and vibrations to the application. Regarding the non-functional progress we made several usability tests, UX Pyramid Analysis and worked on the research document. 
 
-To be continued... 🏗️
+My personal development input this sprint was the payment page mock up, sound / vibration feedback and settings implementation. For the non technical input, I made the UX Pyramid ([source](https://syndicode.com/blog/the-ux-design-pyramid-with-the-user-needs/)) analysis and filled in several research questions from the Research Document. In addition, I tested the application on my friends and family that meet target audience criteria (has dietary preferences) and received a very positive responses. 
 
 Deployment : 
 ![image](https://user-images.githubusercontent.com/102149932/207851421-1fb267ce-ce2e-40a0-a31b-020393eead16.png)
@@ -12,4 +12,5 @@ Sprint Retrospective:
 ![image](https://user-images.githubusercontent.com/102149932/207851476-0ab4677a-baf7-469e-bed3-33e964918a95.png)
 
 
-To be done in next sprint : UX Pyramid ([source](https://syndicode.com/blog/the-ux-design-pyramid-with-the-user-needs/))
+
+To be continued... 🏗️
