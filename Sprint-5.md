@@ -3,7 +3,7 @@ During this sprint we were more involved with another team in our daily activiti
 
 Regarding the application implementation, my team has made a lot of progress. We have finished the the empty basket feature, added slider, improved AR navigation, created payment page and added the sounds and vibrations to the application. Regarding the non-functional progress we made several usability tests, [UX Pyramid Analysis](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Research/The%20UX%20Pyramid%20Analysis.docx) and worked on the [Research Document](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Research/Research%20Document.docx). 
 
-My personal development input this sprint was the payment page mock up, sound / vibration feedback and settings implementation. For the non technical input, I made the UX Pyramid ([source](https://syndicode.com/blog/the-ux-design-pyramid-with-the-user-needs/)) analysis and filled in several research questions from the Research Document. In addition, I tested the application on my friends and family that meet target audience criteria (has dietary preferences) and received a very positive responses. 
+My personal development input this sprint was the payment page mock up, sound / vibration feedback and settings implementation. For the non technical input, I made the UX Pyramid ([source](https://syndicode.com/blog/the-ux-design-pyramid-with-the-user-needs/)) analysis and filled in several research questions from the Research Document. In addition, I tested the application with my friends and family that meet target audience criteria (has dietary preferences) and received a very positive responses. 
 
 Lastly, we worked on application deployment to [Google Play Store](https://play.google.com/store/apps/details?id=com.jumbo.barcode_prototype) and Apple App Store. For now we have only deployed for closed testing on Play Store: 
 
@@ -14,5 +14,7 @@ The presentation can be located [here](https://github.com/EditaAnomaly/ASM7-Port
 
 After the demo, we had a small Sprint Retrospective and filled in Peer Reviews in Canvas. 
 ![image](https://user-images.githubusercontent.com/102149932/207851476-0ab4677a-baf7-469e-bed3-33e964918a95.png)
+![image](https://user-images.githubusercontent.com/102149932/207877349-128061d5-9d41-4d45-ab28-ea6fd5b71dfc.png)
+
 
 To be continued... 🏗️
