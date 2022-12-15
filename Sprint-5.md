@@ -7,13 +7,7 @@ My personal development input this sprint was the payment page mock up, sound / 
 
 Lastly, we worked on application deployment to Google Play Store and Apple App Store. For now we have only deployed for closed testing on Play Store: 
 
-![mobile app](https://user-images.githubusercontent.com/102149932/207865410-61feacdf-b606-4df7-89c1-3f662bb4d573.png)![jumbo app](https://user-images.githubusercontent.com/102149932/207865475-4e1d9878-a5be-4bfc-9949-537938ee0040.png)
 ![image](https://user-images.githubusercontent.com/102149932/207866338-f577262d-3351-48a3-ba97-9110d901e537.png)
-
-
-
-
-
 
 As usual we have closed our sprint with the demo to our client where we presented the progress made in the last 3 weeks and demoed the application.
 The presentation can be located [here]().
