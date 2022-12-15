@@ -5,12 +5,13 @@ Regarding the application implementation, my team has made a lot of progress. We
 
 My personal development input this sprint was the payment page mock up, sound / vibration feedback and settings implementation. For the non technical input, I made the UX Pyramid ([source](https://syndicode.com/blog/the-ux-design-pyramid-with-the-user-needs/)) analysis and filled in several research questions from the Research Document. In addition, I tested the application on my friends and family that meet target audience criteria (has dietary preferences) and received a very positive responses. 
 
-Deployment : 
+Lastly, we worked on application deployment to Google Play Store and Apple App Store. For now we have only deployed for closed testing on Play Store: 
 ![image](https://user-images.githubusercontent.com/102149932/207851421-1fb267ce-ce2e-40a0-a31b-020393eead16.png)
 
-Sprint Retrospective: 
+As usual we have closed our sprint with the demo to our client where we presented the progress made in the last 3 weeks and demoed the application.
+The presentation can be located [here]().
+
+After the demo, we had a small Sprint Retrospective and filled in Peer Reviews in Canvas. 
 ![image](https://user-images.githubusercontent.com/102149932/207851476-0ab4677a-baf7-469e-bed3-33e964918a95.png)
-
-
 
 To be continued... 🏗️
