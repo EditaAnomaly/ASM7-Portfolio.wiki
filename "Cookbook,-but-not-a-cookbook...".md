@@ -63,9 +63,11 @@ These were very useful, I especially liked the dark side suggestion, however, ti
 <kbd>[Realization](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-realization)</kbd>
 
 I began the implementation from the challenge page as it is the core of my idea. The first challenge was implementing the camera use to save the image.
-Next I added a database to store the saved images for each challenge. It was quite complex to figure out how to connect the images with correct challenges and correct gems. For this Proof of Concept I used app preferences setting to save the number of the challenge/gem/image to keep them all connected. Next step is to create a gem chest. The gems and chest page was rather easy to add, however, once I started on navigation bar, the real challenge began. 
+Next I added a database to store the saved images for each challenge. It was quite complex to figure out how to connect the images with correct challenges and correct gems. For this Proof of Concept I used app preferences setting to save the number of the challenge/gem/image to keep them all connected. Next step is to create a gem chest. The gems and chest page was rather easy to add, however, once I started on navigation bar, the real challenge began. The navigation required to use fragments and this was completely new to me. I struggled for several days but in the end I got the hang of it. 
+Finally, I fixed the minor graphical issues, implemented tips and added sounds and vibration feedback upon certain clicks. This made the application feel more complete, thus I deployed it as a second version. 
 
-The application progress can be found in the repository under Individual Project section.
+What is left, is the username for saving images in private folder and fixing the saved image quality. The latter proved to be a real challenge as it required using the local storage of the phone to be able to save the image in its real size. However, I leave it last as it does not necessarily add direct value to the POC.
+The application can be found in the repository under Individual Project section.
 
 ### 👩🏻‍🚀🚀 Deployment Phase 
 To have some sort of deployment in time for the sprint end, I had to start early and deploy an unfinished app as it takes long time for Google to verify the app in each step. 
