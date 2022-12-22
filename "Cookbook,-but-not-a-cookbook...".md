@@ -72,6 +72,7 @@ What is still left is fixing the saved image quality. Sadly, it proved to be a r
 The current application can be found in the [repository](https://github.com/EditaAnomaly/ASM7-Portfolio/tree/main/Individual%20Project/Vegiapp) under Individual Project section and in [the Play Store)(https://play.google.com/store/apps/details?id=yoda.challenge.vegia).
 
 ### 👩🏻‍🚀🚀 Deployment Phase 
+<kbd>[Realization](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-realization)</kbd>
 To have some sort of deployment in time for the sprint end, I had to start early and deploy an unfinished app as it takes long time for Google to verify the app in each step. 
 First, it took a long time to complete the developer account to be able to add an application (a lot of personal data was required). Second step was filling in all app data such as contents, screenshots, target audience, privacy policy, app security, data usage, payment details etc. All these need to be validated and approved by Google Console. I was eventually able to deploy the application for internal testing (as it is still incomplete). The deployment to production should be easier and hopefully faster, as only to reach this stage took me almost 3 weeks. 
 ![image](https://user-images.githubusercontent.com/102149932/207100578-96033c78-e4b1-4b51-8eea-ff1a44fe6a58.png)
