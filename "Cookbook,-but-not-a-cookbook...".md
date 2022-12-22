@@ -66,14 +66,15 @@ I began the implementation from the challenge page as it is the core of my idea.
 Next I added a database to store the saved images for each challenge. It was quite complex to figure out how to connect the images with correct challenges and correct gems. For this Proof of Concept I used app preferences setting to save the number of the challenge/gem/image to keep them all connected. Next step is to create a gem chest. The gems and chest page was rather easy to add, however, once I started on navigation bar, the real challenge began. The navigation required to use fragments and this was completely new to me. I struggled for several days but in the end I got the hang of it. 
 Finally, I fixed the minor graphical issues, implemented tips and added sounds and vibration feedback upon certain clicks. This made the application feel more complete, thus I deployed it as a second version. 
 
-What is left, is the username for saving images in private folder and fixing the saved image quality. The latter proved to be a real challenge as it required using the local storage of the phone to be able to save the image in its real size. However, I leave it last as it does not necessarily add direct value to the POC.
-The application can be found in the repository under Individual Project section.
+Lastly, I added a username pop up upon opening the application for the first time. This allowed the separation of images among users based on their name.   Thus, I prepared the second presentation and deployed the 3rd version to Play Store for Open Testing. 
+
+What is still left is fixing the saved image quality. Sadly, it proved to be a real challenge as it required using the local storage of the phone to be able to save the image in its real size and then use it's uri to pass to the firestore. However, I leave it last as it does not necessarily add direct value to the POC and I already attempted to implement this a few times (unsuccessfully). Given more time, it would be my top focus, next I would expand the application and add an Ending to it.
+The current application can be found in the repository under Individual Project section and in the Play Store.
 
 ### 👩🏻‍🚀🚀 Deployment Phase 
 To have some sort of deployment in time for the sprint end, I had to start early and deploy an unfinished app as it takes long time for Google to verify the app in each step. 
-First, it took a long time to complete the developer account to be able to add an application (a lot of personal data was required). Second step was filling in all app data such as contents, screenshots, target audience, privacy policy, app security, data usage, payment details etc. All these need to be validated and approved by Google Console. I was eventually able to deploy the application for closed testing (as it is still incomplete). The deployment to production should be easier and hopefully faster, as only to reach this stage took me almost 3 weeks. 
+First, it took a long time to complete the developer account to be able to add an application (a lot of personal data was required). Second step was filling in all app data such as contents, screenshots, target audience, privacy policy, app security, data usage, payment details etc. All these need to be validated and approved by Google Console. I was eventually able to deploy the application for internal testing (as it is still incomplete). The deployment to production should be easier and hopefully faster, as only to reach this stage took me almost 3 weeks. 
 ![image](https://user-images.githubusercontent.com/102149932/207100578-96033c78-e4b1-4b51-8eea-ff1a44fe6a58.png)
 
 After making more progress on the application (implementing logical interactions between pages and adding settings), I deployed a second version for the closed testing. 
-
-to be continued...🚧
+Finally, before the Christmas holidays the application was functioning and had most of the features that I initially set out to implement, thus I deployed it to open testing as version 3. 
