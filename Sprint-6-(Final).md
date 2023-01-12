@@ -8,3 +8,7 @@ In the meantime we worked on mocking the shopping list, as it would enable the n
 
 We reviewed our documents and bundled them for the handover to the client. Furthermore, we prepared a [presentation for the final demo](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Presentations/Sprint%206%20Demo%20FINAL.pptx). I also came up with some tasks for the [Retrospective meeting](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Scrum%20Stuff/LAST%20RETRO.pptx) for the team to reflect on the project and make final peer reviews. <kbd>[Manage & Control](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-manage--control)</kbd>
 <kbd>[Professional skills](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-professional-skills)</kbd>
+![sprint 6 superpowers_s](https://user-images.githubusercontent.com/102149932/212059016-2eb55a98-576d-4813-a0bd-445782b7d2f8.jpg)
+![sprint 6_4Ls](https://user-images.githubusercontent.com/102149932/212059051-62e23517-a23b-44dd-88e2-b8b81463a03c.jpg)
+
+
