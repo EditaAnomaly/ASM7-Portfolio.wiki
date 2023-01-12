@@ -10,7 +10,7 @@ We reviewed our documents and bundled them for the handover to the client. Furth
 <kbd>[Professional skills](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-professional-skills)</kbd>
 
 ![sprint 6 superpowers_s](https://user-images.githubusercontent.com/102149932/212059218-d385d7df-c069-433c-939d-fa9052f49668.jpg) 
-![sprint 6_4Ls](https://user-images.githubusercontent.com/102149932/212059232-13576db4-b211-4107-bc5e-903e03a803c6.jpg)
+ ![sprint 6_4Ls](https://user-images.githubusercontent.com/102149932/212059232-13576db4-b211-4107-bc5e-903e03a803c6.jpg)
 ![image](https://user-images.githubusercontent.com/102149932/212060287-595ff804-0a00-4d61-a0e1-8b61782d6b85.png)
 
 
