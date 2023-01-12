@@ -8,6 +8,7 @@ In the meantime we worked on mocking the shopping list, as it would enable the n
 
 We reviewed our documents and bundled them for the handover to the client. Furthermore, we prepared a [presentation for the final demo](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Presentations/Sprint%206%20Demo%20FINAL.pptx). 
 The presentation was very well received, client loved our work and admitted that the company was inspired by our idea. Curently, they are working on a similar solution. They did advice us to make a recording to add to handover files. The recording cam be found [here](https://www.youtube.com/watch?v=3p9VMkBYENI).
+
 Lastly, I came up with some tasks for the [Retrospective meeting](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Group%20Project/Scrum%20Stuff/LAST%20RETRO.pptx) for the team to reflect on the project and make final peer reviews (images below). <kbd>[Manage & Control](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-manage--control)</kbd>
 <kbd>[Professional skills](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-professional-skills)</kbd>
 
