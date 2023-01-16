@@ -69,7 +69,7 @@ Finally, I fixed the minor graphical issues, implemented tips and added sounds a
 Lastly, I added a username pop up upon opening the application for the first time. This allowed the separation of images among users based on their name.   Thus, I prepared the [second presentation](https://github.com/EditaAnomaly/ASM7-Portfolio/blob/main/Individual%20Project/IP%20app/Presentation02.pptx) and deployed the 3rd version to Play Store for Open Testing. 
 
 What is still left is fixing the saved image quality. Sadly, it proved to be a real challenge as it required using the local storage of the phone to be able to save the image in its real size and then use it's uri to pass to the firestore. However, I leave it last as it does not necessarily add direct value to the POC and I already attempted to implement this a few times (unsuccessfully). Given more time, it would be my top focus, next I would expand the application and add an Ending to it.
-The current application can be found in the [repository](https://github.com/EditaAnomaly/ASM7-Portfolio/tree/main/Individual%20Project/Vegiapp) under Individual Project section and in [the Play Store)(https://play.google.com/store/apps/details?id=yoda.challenge.vegia).
+The current application can be found in the [repository](https://github.com/EditaAnomaly/ASM7-Portfolio/tree/main/Individual%20Project/Vegiapp) under Individual Project section and in [the Play Store](https://play.google.com/store/apps/details?id=yoda.challenge.vegia).
 
 ### 👩🏻‍🚀🚀 Deployment Phase 
 <kbd>[Realization](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki#-realization)</kbd>
