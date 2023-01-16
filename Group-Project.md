@@ -19,5 +19,5 @@ Karel is Back! The merger between two teams.
 ## [➰ Sprint 5](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Sprint-5)
 Developing, developing, developing... Bringing the shared solution to life!
 
-## [➰ Sprint 5](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Sprint-6-(Final))
+## [➰ Sprint 6](https://github.com/EditaAnomaly/ASM7-Portfolio/wiki/Sprint-6-(Final))
 The last mile to wrap up the project, present the efforts and prepare the handover.
